@@ -1,5 +1,0 @@
-set,first_date,last_date,days,rows,orders,pct_rows_failed,pct_orders_failed
-train (all),2026-09-07,2026-10-18,42,136404,30061,23.2,14.6
-  fit (tuning),2026-09-07,2026-10-04,28,89770,19885,22.8,14.3
-  validation (tuning),2026-10-05,2026-10-18,14,46634,10176,23.9,15.1
-test,2026-10-19,2026-11-01,14,47234,10136,24.2,15.8

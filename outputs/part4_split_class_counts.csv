@@ -1,0 +1,8 @@
+reason_label,train,validation,test,total
+missing_or_substitution,83,14,15,112
+no_issue,603,122,131,856
+price,49,9,9,67
+product_quality,112,23,20,155
+staff_service,32,7,8,47
+wait_time,147,30,29,206
+total,1026,205,212,1443

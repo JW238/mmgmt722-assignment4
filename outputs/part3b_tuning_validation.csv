@@ -1,0 +1,25 @@
+model,params,val_PR_AUC,val_ROC_AUC
+Logistic regression,"C=0.01, class_weight=None",0.8596,0.9398
+Logistic regression,"C=0.01, class_weight=balanced",0.8587,0.9401
+Logistic regression,"C=0.1, class_weight=None",0.8595,0.9398
+Logistic regression,"C=0.1, class_weight=balanced",0.8584,0.9401
+Logistic regression,"C=1.0, class_weight=None",0.8594,0.9398
+Logistic regression,"C=1.0, class_weight=balanced",0.8583,0.9401
+Logistic regression,"C=10.0, class_weight=None",0.8594,0.9398
+Logistic regression,"C=10.0, class_weight=balanced",0.8583,0.9401
+Random forest,"max_depth=6, min_samples_leaf=10",0.8336,0.9286
+Random forest,"max_depth=6, min_samples_leaf=25",0.8339,0.9289
+Random forest,"max_depth=6, min_samples_leaf=100",0.8327,0.9283
+Random forest,"max_depth=10, min_samples_leaf=10",0.8604,0.9417
+Random forest,"max_depth=10, min_samples_leaf=25",0.8596,0.9415
+Random forest,"max_depth=10, min_samples_leaf=100",0.8547,0.9397
+Random forest,"max_depth=14, min_samples_leaf=10",0.8661,0.9445
+Random forest,"max_depth=14, min_samples_leaf=25",0.8638,0.944
+Random forest,"max_depth=14, min_samples_leaf=100",0.856,0.9407
+Random forest,"max_depth=18, min_samples_leaf=10",0.8662,0.9448
+Random forest,"max_depth=18, min_samples_leaf=25",0.8643,0.9442
+Random forest,"max_depth=18, min_samples_leaf=100",0.8564,0.9408
+Random forest,"max_depth=None, min_samples_leaf=10",0.8675,0.945
+Random forest,"max_depth=None, min_samples_leaf=25",0.8645,0.9442
+Random forest,"max_depth=None, min_samples_leaf=100",0.8554,0.9405
+Baseline (rate by channel x minutes),-,0.4466,0.7002

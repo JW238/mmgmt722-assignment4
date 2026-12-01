@@ -14,6 +14,7 @@ The written answers, charts and memos are in the separate report (PDF) submitted
 | `Part4_0_Prepare_Reviews.ipynb` | Part 4 preparation – review split (group-aware, stratified) and store links, written to `outputs/` |
 | `Part4_Reviews.ipynb` | Part 4 – DistilBERT fine-tuning, sentiment-model comparison, store comparison, 4(d) (needs a Colab GPU) |
 | `outputs/` | Tables (CSV) and charts (HTML) produced by the notebooks; also the CSV inputs for `Part4_Reviews.ipynb` |
+| `AI_Appendix.md` | How AI tools were used in this assignment (also at the end of the report) |
 
 ### Objects created in `jj_market_express.duckdb`
 

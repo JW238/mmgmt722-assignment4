@@ -14,6 +14,7 @@ The written answers, charts and memos are in the separate report (PDF) submitted
 | `Part4_0_Prepare_Reviews.ipynb` | Part 4 preparation – review split (group-aware, stratified) and store links, written to `outputs/` |
 | `Part4_Reviews.ipynb` | Part 4 – DistilBERT fine-tuning, sentiment-model comparison, store comparison, 4(d) (needs a Colab GPU) |
 | `outputs/` | Tables (CSV) and charts (HTML) produced by the notebooks; also the CSV inputs for `Part4_Reviews.ipynb` |
+| `outputs/part4_results/` | Results of `Part4_Reviews.ipynb` from Colab (tables and charts; the fine-tuned model is not included because of its size) |
 | `AI_Appendix.md` | How AI tools were used in this assignment (also at the end of the report) |
 
 ### Objects created in `jj_market_express.duckdb`
@@ -41,7 +42,7 @@ Run the notebooks in order: Part 1 → Part 2 → Part 3 → Part 4 preparation 
 **Locally**: open the notebooks with Jupyter from this folder, with `duckdb`, `pandas`, `scikit-learn` and `plotly`
 installed.
 
-The notebooks for Parts 1–3 and the Part 4 preparation are saved with their outputs. Re-running Part 1 and Part 3
+All notebooks are saved with their outputs (`Part4_Reviews.ipynb` was run in Colab on a T4 GPU). Re-running Part 1 and Part 3
 re-creates the same views and table (`CREATE OR REPLACE`).
 
 ## Methods summary

@@ -1,0 +1,3 @@
+model,macro_f1,accuracy
+Majority class (always no_issue),0.12730806608357628,0.6179245283018868
+DistilBERT fine-tuned (lr=5e-05),0.8140169549620615,0.8773584905660378

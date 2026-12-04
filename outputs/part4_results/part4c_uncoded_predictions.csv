@@ -1,0 +1,603 @@
+review_id,order_id,model_text,pred_label,pred_confidence
+R000002,JJ0000322,"Ordered by mistake while browsing and cancelled right away. No issue with the store, the app made it easy.",no_issue,0.40946072
+R000003,JJ0000014,Courier had it to my door before I finished unloading the dishwasher. Very happy.,no_issue,0.48580715
+R000006,JJ0000203,Everything arrived cold and well packed. Great service.,no_issue,0.85135186
+R000009,JJ0000061,"Waited forever for the courier to even get the bag. Cancelled and drove to the store myself. Also one of my coupons vanished, but whatever.",wait_time,0.90392464
+R000011,JJ0000070,"Really prompt, and the prices were the same as in store which surprised me. Good job.",no_issue,0.6980044
+R000012,JJ0000356,"Second time using pickup, both times flawless.",no_issue,0.7876192
+R000015,JJ0000083,"Super speedy service, only 25 minutes late. Who needs dinner on time anyway.",wait_time,0.7287735
+R000016,JJ0000588,Courier was friendly and nothing was missing. Will keep using it.,no_issue,0.8510511
+R000029,JJ0000538,The young man at pickup barely looked at me and dropped the bags on the ground next to my car.,staff_service,0.7162059
+R000030,JJ0000295,too pricey,product_quality,0.7564787
+R000041,JJ0000966,Good as usual.,no_issue,0.8411112
+R000046,JJ0001207,Everything I ordered was there and nothing was squished. Thanks!,product_quality,0.5399063
+R000052,JJ0000999,"Everything was there and on time. Gave two stars because the app kept crashing at checkout, not the store's fault.",no_issue,0.620845
+R000056,JJ0000898,Courier was efficient.,no_issue,0.8495452
+R000060,JJ0001040,Order was fine and on time. One star because I accidentally hit one. Sorry!,no_issue,0.80852723
+R000061,JJ0001043,A little behind schedule but they apologized and everything was correct and fresh.,no_issue,0.5635009
+R000062,JJ0001162,"Friendly staff and a complete order, and the frozen stuff was still frozen. Perfect.",no_issue,0.8384865
+R000067,JJ0000804,Nobody started packing my order for ages apparently. Cancelled when it hit 50 minutes.,wait_time,0.9021965
+R000071,JJ0001617,"Fine, got my groceries.",no_issue,0.81448966
+R000081,JJ0001542,Order on time and correct. Two stars only because I wish there were more pickup slots in the evening.,no_issue,0.77854466
+R000084,JJ0001783,Good. The frozen stuff was well bagged.,no_issue,0.55974156
+R000088,JJ0001426,"All good on the order itself, no waiting and nothing missing. I just think the app is clunky.",no_issue,0.80027246
+R000099,JJ0002502,The bananas were black and the lettuce was slimy. Courier was fine.,product_quality,0.93364656
+R000101,JJ0002126,"All good, everything there. Not sure why I clicked one star, sorry.",no_issue,0.8108141
+R000104,JJ0002275,"""Oh wonderful, a """"45 minute"""" pickup that only took 45 minutes of me sitting in the car. Wait, no, it was ready early, it was the bag handoff that took forever.""",wait_time,0.4453122
+R000105,JJ0002520,"Ready on time, no issues.",no_issue,0.84762573
+R000108,JJ0002159,Staff were helpful and everything was correct. Thanks.,no_issue,0.82074714
+R000109,JJ0002162,Nice and quick.,no_issue,0.8200884
+R000112,JJ0002415,Charged me more than the app total. Need to look at my receipt more carefully next time.,price,0.8732215
+R000122,JJ0002339,"Delivery was fine and quick, but $4.99 plus a service fee plus bag fee for a $30 order is too much.",price,0.93201536
+R000123,JJ0002226,Order complete. No issues.,no_issue,0.84098613
+R000125,JJ0002088,"Got there on time and then sat waiting for 25 minutes. The groceries were fine, just slow.",wait_time,0.85005516
+R000130,JJ0003279,"Fast pickup, but where were my apples and the pasta sauce?",missing_or_substitution,0.88375366
+R000135,JJ0003004,Courier was right on time. Thanks!,no_issue,0.84424895
+R000148,JJ0002683,Courier was on time but half the produce wasn't in the bags. Called and no one knew what happened.,missing_or_substitution,0.7260446
+R000149,JJ0002686,Delivery was on time but the frozen peas were slushy and the berries leaked everywhere.,product_quality,0.92871827
+R000150,JJ0003205,Cancelled because I left work early and went to the store myself. Nothing wrong with the service.,no_issue,0.5736993
+R000153,JJ0003361,The milk was warm and the yogurt was too. Not safe.,product_quality,0.92423517
+R000157,JJ0002951,The driver handed everything over with a smile and the dinner ingredients were all accounted for.,no_issue,0.73642534
+R000158,JJ0003244,Ran a bit late tonight but everything was there and the staff apologized. Fine.,wait_time,0.71032506
+R000164,JJ0004112,Smooth pickup.,no_issue,0.82309496
+R000167,JJ0003409,Lots of frozen stuff in this order and all of it was perfect.,no_issue,0.80500734
+R000169,JJ0003658,The avocados were rock hard and the tomatoes were bruised.,product_quality,0.93449414
+R000171,JJ0003976,The order didn't have my cheese or bread in it.,missing_or_substitution,0.9220827
+R000178,JJ0003697,All good.,no_issue,0.845111
+R000181,JJ0003708,Courier showed up well after the time I was given.,no_issue,0.38376516
+R000183,JJ0003498,not fresh,no_issue,0.44207865
+R000185,JJ0003893,"Got someone else's bag, apparently. Different brand of everything. Also the staffer seemed annoyed, but that's minor.",staff_service,0.53188455
+R000187,JJ0004030,expensive,price,0.8195555
+R000190,JJ0004172,Everything there and on time.,no_issue,0.84335816
+R000193,JJ0003749,"Easy pickup, everything was there.",no_issue,0.835455
+R000199,JJ0003612,Waited at the curb way past my time. Food was okay.,wait_time,0.85386056
+R000207,JJ0004829,"The bread was squashed. Also they put a different brand of milk in, but that's minor.",product_quality,0.90566355
+R000217,JJ0004871,Friendly staff and fresh produce.,no_issue,0.7308042
+R000218,JJ0004611,Staff were polite. But the frozen stuff had thawed.,product_quality,0.9299948
+R000222,JJ0004883,"Grabbed my order after school pickup, the kids didn't even have time to get restless.",wait_time,0.46748954
+R000227,JJ0004512,"Bags were neatly sorted, cold stuff together, heavy stuff on the bottom.",no_issue,0.7765782
+R000232,JJ0004908,ok,no_issue,0.82352996
+R000234,JJ0004403,Fast pickup but missing the milk and the eggs.,missing_or_substitution,0.9284433
+R000237,JJ0004409,"Everything was fine and the staff were nice. One star was a misclick, sorry.",no_issue,0.80714375
+R000242,JJ0005476,"Ready on time, but the strawberries were mushy and the milk was warm.",product_quality,0.93207014
+R000243,JJ0005337,"Friendly staff, quick pickup.",no_issue,0.7738686
+R000251,JJ0005160,Courier was a couple of minutes behind but everything was cold and nothing was missing. Totally fine.,wait_time,0.4873625
+R000254,JJ0005031,"Delivery was on time, I'll give them that. But no onions, no garlic, and no rice. Hard to cook dinner.",missing_or_substitution,0.9200242
+R000255,JJ0005034,The tomatoes were mushy and two of the peaches had big soft spots.,product_quality,0.9314652
+R000259,JJ0005435,The order showed up a good 15 minutes after the window and nobody bothered to update the app.,wait_time,0.8255364
+R000263,JJ0005220,Took a bit longer than promised but the staff apologized and everything was fresh. I'll let it slide.,no_issue,0.34124276
+R000264,JJ0005722,Courier was polite.,no_issue,0.7477424
+R000266,JJ0006089,Delivery was smooth.,no_issue,0.84964347
+R000268,JJ0005990,"Courier came right on time, groceries cold, no substitutions. Great.",no_issue,0.84620965
+R000276,JJ0006004,Gave up waiting and cancelled. The person on the phone was nice about it though.,wait_time,0.7249733
+R000278,JJ0006109,Courier was quick and nothing was missing.,no_issue,0.85520715
+R000284,JJ0005657,"Ready early, very nice.",no_issue,0.83859926
+R000285,JJ0006027,Courier was on time and the substitutions made sense.,no_issue,0.8382666
+R000287,JJ0005810,Waited 45 minutes and the courier still hadn't been given my order. Cancelled.,wait_time,0.9091039
+R000291,JJ0005691,Did what I needed it to do on a Thursday evening.,no_issue,0.8547146
+R000297,JJ0005716,"What a delightful surprise, half the order soggy and thawed. Five stars for creativity.",product_quality,0.92867047
+R000298,JJ0006611,"""Oh perfect, the """"ready"""" text came and then I sat at the curb another 20 minutes. Love it.""",wait_time,0.8099423
+R000300,JJ0006196,"Ready on time, thanks.",no_issue,0.8509746
+R000302,JJ0006514,"Courier was quick. Accidental one-star, everything was great.",no_issue,0.8530147
+R000303,JJ0006211,Courier was polite but the bag was missing the eggs and bread.,missing_or_substitution,0.92010033
+R000304,JJ0006219,Order was complete and no waiting at the curb.,no_issue,0.4519228
+R000306,JJ0006531,good job,no_issue,0.75110096
+R000310,JJ0006432,"Standard pickup, groceries were as expected.",no_issue,0.85434747
+R000311,JJ0006281,nice,no_issue,0.6539779
+R000314,JJ0006671,No hassle getting my weekly order this afternoon.,no_issue,0.68353474
+R000319,JJ0006680,Courier was a bit late but everything was cold and correct. No complaints.,wait_time,0.56190246
+R000325,JJ0006577,"After a long shift this was exactly what I needed, in and out.",no_issue,0.7387129
+R000329,JJ0006724,Courier was right on time and friendly.,no_issue,0.84133685
+R000330,JJ0006589,Courier was quick and polite.,no_issue,0.803013
+R000338,JJ0007468,Fresh bread and no waiting at all. Great.,missing_or_substitution,0.5664372
+R000341,JJ0007084,"The milk and eggs were packed separately from the canned goods, and the courier was lovely.",product_quality,0.57573926
+R000342,JJ0007097,Courier was right on time and the produce was fresh.,no_issue,0.8706681
+R000343,JJ0007099,The order arrived and the courier was courteous. Average experience.,no_issue,0.8300343
+R000349,JJ0007120,"The pickup itself was smooth, but my laundry pods weren't in the bags. Five stars for the staff though.",missing_or_substitution,0.72525716
+R000354,JJ0006939,"Delivery was on time, but they substituted my oat milk for regular milk. I'm lactose intolerant.",missing_or_substitution,0.8669795
+R000355,JJ0007403,Courier was on time but the bananas weren't in the order.,missing_or_substitution,0.8956113
+R000357,JJ0007303,Courier was a few minutes late but no big deal. Two stars because the app made me reselect my store twice.,no_issue,0.4073451
+R000358,JJ0007305,perfect,no_issue,0.7842685
+R000367,JJ0007568,Pickup was fine.,no_issue,0.85884243
+R000368,JJ0007459,slow delivery,no_issue,0.7493954
+R000369,JJ0008080,Opened at 8 and my order was the first one out the door.,no_issue,0.69158083
+R000376,JJ0007601,The bread was squished and the grapes were mushy. Courier was fine.,product_quality,0.9310988
+R000378,JJ0007609,Such a warm greeting. I didn't realize I was interrupting her break by picking up my groceries.,staff_service,0.7006142
+R000385,JJ0008122,great,missing_or_substitution,0.40222347
+R000391,JJ0007871,Courier never got my order. Cancelled after waiting nearly an hour.,wait_time,0.90791106
+R000394,JJ0007710,"Quick, friendly, no substitutions.",no_issue,0.75652105
+R000395,JJ0008159,Courier was on time and the produce looked great.,no_issue,0.86471003
+R000397,JJ0007719,"Rainy day, didn't even have to get out of the car. Perfect.",no_issue,0.7927879
+R000400,JJ0008052,"They gave me the wrong brand of everything. Also the bag ripped on the way in, minor.",missing_or_substitution,0.7108783
+R000404,JJ0007929,"Order was ready well after my time, sat in the car for 15 minutes.",wait_time,0.84038675
+R000407,JJ0007947,"A little late, fine, but no butter and no milk in the bags. Rest was okay.",missing_or_substitution,0.92571855
+R000409,JJ0008610,Cancelled when I saw the final price was way more than the cart total. Online fees are out of control.,price,0.920579
+R000411,JJ0009177,great,missing_or_substitution,0.40222347
+R000412,JJ0008806,Fresh produce and the staff were polite.,no_issue,0.82236195
+R000418,JJ0008387,Courier was polite and nothing was missing.,no_issue,0.8392411
+R000421,JJ0009203,pricey,product_quality,0.84857583
+R000423,JJ0008669,"The order was fine, but the online price for chicken breast was three dollars more than the store flyer.",price,0.72990215
+R000428,JJ0009068,Courier was a couple of minutes late but nothing was missing. All good.,wait_time,0.65732723
+R000433,JJ0008483,Everything was fine and nothing missing. One star by mistake.,no_issue,0.84367734
+R000434,JJ0008490,"Staff were nice, but the lettuce was slimy and the peppers were wrinkled.",product_quality,0.93319213
+R000441,JJ0008939,Delivery was over 20 minutes late.,wait_time,0.8902741
+R000445,JJ0008949,"Waited too long, courier was stuck at the store. Cancelled.",wait_time,0.90816545
+R000448,JJ0009319,way too slow,no_issue,0.3553958
+R000452,JJ0008588,Gave up after 40 minutes and cancelled.,wait_time,0.89477855
+R000453,JJ0008590,Over half an hour late. My kids ate cereal for dinner.,wait_time,0.7490479
+R000455,JJ0008977,"Order came out late, but the staff were very apologetic. Still, 17 minutes is 17 minutes.",wait_time,0.78761804
+R000460,JJ0009732,Pickup was a few minutes late but everything was cold and complete. Fine.,wait_time,0.46567956
+R000463,JJ0009865,Nothing missing and quick.,no_issue,0.82656044
+R000464,JJ0009362,"The deli counter sliced my ham exactly how I asked, and nothing was left out.",missing_or_substitution,0.88870627
+R000467,JJ0009578,Order was correct and on time. Low rating because parking was full and I had to circle.,no_issue,0.8465766
+R000469,JJ0009382,Staff at the store yelled at the courier in front of me. Very unprofessional.,staff_service,0.77203214
+R000472,JJ0009591,"Took ages, cancelled. Also the app crashed when I tried, minor.",wait_time,0.8872502
+R000484,JJ0009929,Pickup was simple and quick.,no_issue,0.8313622
+R000489,JJ0009676,"Fantastic courier, he even remembered which door to use from last time.",staff_service,0.3815751
+R000490,JJ0010062,"Got the full order, the cashier at the curb was chatty in a good way.",staff_service,0.5558293
+R000494,JJ0009703,"Order was ready but I had to wait at the curb for someone to bring it out. Also a bag ripped, minor.",wait_time,0.68922263
+R000497,JJ0009521,The fruit was ripe and the delivery bags were sturdy. Pickup girl was sweet.,product_quality,0.79211885
+R000499,JJ0009842,Courier was right around the promised time. Good.,no_issue,0.84651935
+R000500,JJ0009542,"Oh great, only 20 minutes late. Who needs a dinner plan anyway.",wait_time,0.8775047
+R000509,JJ0010135,"Fast pickup but missing the eggs, milk, and the dish soap.",missing_or_substitution,0.91026914
+R000512,JJ0010413,Ready a few minutes late and I sat at the curb waiting.,wait_time,0.8816176
+R000516,JJ0010555,Fresh produce and frozen stuff still frozen.,no_issue,0.55714494
+R000517,JJ0010444,Everything I asked for and no weird substitutions. Staff were pleasant.,no_issue,0.7150793
+R000518,JJ0010450,"Afternoon delivery, no problems.",no_issue,0.8405548
+R000520,JJ0010314,The courier was early and the frozen bag still had frost on it.,no_issue,0.60415035
+R000527,JJ0010603,Fresh produce and no substitutions. Good order.,no_issue,0.7691055
+R000529,JJ0010987,Courier was quick and the frozen things were well bagged.,no_issue,0.85341114
+R000531,JJ0010707,"Everything there, no waiting. Nice staff.",no_issue,0.846148
+R000532,JJ0011015,"Love the pickup, so much faster than shopping.",no_issue,0.7942021
+R000533,JJ0010877,My pasta and sauce weren't in the bags.,missing_or_substitution,0.909692
+R000535,JJ0010886,Ready almost exactly on time.,no_issue,0.8573427
+R000536,JJ0011024,"Courier was polite and quick, and nothing was missing.",no_issue,0.83432746
+R000546,JJ0011067,Ready on time and staff were helpful.,no_issue,0.8337824
+R000547,JJ0010942,Courier was quick and the prices matched the store.,no_issue,0.8519477
+R000548,JJ0011071,Courier was right on time and polite. But the frozen shrimp was soft and smelled.,product_quality,0.8833621
+R000550,JJ0010957,Fine pickup.,no_issue,0.8437057
+R000553,JJ0010827,"App said the order was ready, but I had to wait at the curb another 15 minutes before anyone came out.",wait_time,0.87849814
+R000556,JJ0011629,Cancelled because I left town early. No issue.,no_issue,0.72209007
+R000562,JJ0011773,Prices online are higher than in store. I didn't realize until I compared.,price,0.89957744
+R000566,JJ0011690,The ice cream was softer than I'd like but still edible.,product_quality,0.9319816
+R000568,JJ0011918,"Got charged more than the app total and the promo didn't apply. Also one item was substituted, minor.",price,0.9101278
+R000569,JJ0011471,Cancelled since I found it cheaper elsewhere. No issue with the service.,no_issue,0.48726127
+R000571,JJ0011606,"Courier was polite, but they forgot my chicken and the bag of rice.",missing_or_substitution,0.92129797
+R000572,JJ0011840,"The order was ready early, but no one brought it out for ages. Groceries were fine.",no_issue,0.51080596
+R000574,JJ0011497,Thanks for making me late for my kid's practice. Truly express.,no_issue,0.4149696
+R000582,JJ0012404,Groceries showed up as expected.,no_issue,0.8276672
+R000592,JJ0012286,Pickup before lunch went fine.,no_issue,0.86431783
+R000593,JJ0011989,Courier was quick. Two stars because I didn't get a text when it was out for delivery.,no_issue,0.70018756
+R000597,JJ0012448,"A little late, but friendly staff and everything was there.",no_issue,0.66602373
+R000598,JJ0012585,nice,no_issue,0.6539779
+R000602,JJ0012036,Every item made it and the courier wore a smile. Great combo.,no_issue,0.8295902
+R000610,JJ0012074,Huge frozen order and everything stayed frozen. Impressed.,no_issue,0.834232
+R000611,JJ0012079,"The milk was warm and the ice cream was soup. Also the bag ripped, minor.",product_quality,0.93083316
+R000612,JJ0012617,Courier was punctual and wished me a good evening.,staff_service,0.4300526
+R000613,JJ0012083,"Waited too long, cancelled. Also the app froze twice, but that's minor.",wait_time,0.8947965
+R000615,JJ0012104,Right on time.,no_issue,0.851616
+R000626,JJ0013358,Pickup worked well this morning.,no_issue,0.86790675
+R000627,JJ0013196,Courier was 20 minutes late but everything was great.,wait_time,0.8615021
+R000636,JJ0013085,"The order was fine, but the online prices are noticeably higher than the store.",price,0.9226877
+R000640,JJ0013257,My frozen lasagna arrived warm. Great job keeping things fresh.,product_quality,0.8927799
+R000641,JJ0012964,"Courier was a few minutes late, but lots of frozen items and all fine.",wait_time,0.61243474
+R000644,JJ0012786,"The produce looked like it was hand picked, and there was zero wait.",no_issue,0.805855
+R000646,JJ0013120,Fresh produce and frozen stuff still frozen. Great.,no_issue,0.62514526
+R000659,JJ0013455,"Driver came early and everything was there, even the specialty cheese.",missing_or_substitution,0.5144957
+R000669,JJ0013922,Cancelled since I changed my plans. Nothing wrong.,no_issue,0.7849544
+R000670,JJ0014215,Grabbed my order at lunch with no waiting at all.,no_issue,0.75427747
+R000674,JJ0013540,Courier was 10 minutes late. Prices were fine at least.,wait_time,0.89436215
+R000676,JJ0013782,Waited 50 minutes and the courier hadn't even been given the order. Cancelled.,wait_time,0.9086487
+R000680,JJ0013583,"Ready on time, but the ice cream was half melted.",product_quality,0.92841303
+R000681,JJ0013964,"Picked up my order after work, easy.",no_issue,0.8261255
+R000684,JJ0013602,ok,no_issue,0.82353985
+R000687,JJ0013978,"Waited too long, cancelled.",wait_time,0.89933264
+R000692,JJ0014288,"Wow, the frozen pizza arrived as a pizza smoothie. Thanks!",product_quality,0.8235023
+R000694,JJ0013625,Fresh produce and no waiting.,no_issue,0.8293731
+R000700,JJ0014157,Nothing was missing and the frozen peas were still hard as rocks.,product_quality,0.8995698
+R000701,JJ0014003,Nothing missing and fresh.,no_issue,0.82734317
+R000702,JJ0013850,Driver delivered the dinner groceries right on schedule.,no_issue,0.85015047
+R000705,JJ0013667,Ready on time and nothing missing.,no_issue,0.8446683
+R000706,JJ0014176,"Courier was stuck waiting at the store, cancelled. Food quality's normally fine.",wait_time,0.9006384
+R000709,JJ0014179,Cancelled after 45 minutes.,wait_time,0.8896085
+R000711,JJ0014531,Courier came by early and was really pleasant.,no_issue,0.8267766
+R000713,JJ0014801,Courier was quick and the frozen stuff was perfect.,no_issue,0.8561604
+R000721,JJ0014831,All twenty items were there and the staff member loaded my trunk.,no_issue,0.80153716
+R000724,JJ0014576,Courier was fine. Two stars because I didn't get the substitution notification.,no_issue,0.74265677
+R000725,JJ0014839,"Store employee was rude to my courier. Also the bag was torn, minor.",staff_service,0.75888133
+R000726,JJ0014412,Courier was 13 minutes late but called ahead. Appreciated it.,wait_time,0.8008933
+R000733,JJ0014440,Courier was quick and frozen items were still frozen.,no_issue,0.8613424
+R000734,JJ0014852,"Groceries collected, no drama.",no_issue,0.80231196
+R000735,JJ0014964,Got my order at the usual spot.,no_issue,0.84164184
+R000737,JJ0014610,Great service for busy parents.,no_issue,0.77464736
+R000739,JJ0014455,Order was fine. Two stars because I can't change my pickup time in the app.,no_issue,0.76449513
+R000745,JJ0014504,Thanks for the warm yogurt. Exactly how I like my dairy.,product_quality,0.8641579
+R000746,JJ0015000,"Delivered right after the kids' bath time, perfect timing.",no_issue,0.8366043
+R000747,JJ0014514,"The produce was rotten. Also the staff were a bit short with me, minor.",product_quality,0.64738613
+R000750,JJ0015201,Missing the chicken and the rice.,missing_or_substitution,0.9219509
+R000751,JJ0015326,Lots of frozen stuff and all fine.,no_issue,0.8291563
+R000752,JJ0015024,"Morning pickup, nothing out of the ordinary.",no_issue,0.8445741
+R000753,JJ0015328,Courier arrived during the morning rush. Fine.,no_issue,0.8481174
+R000754,JJ0015550,great,missing_or_substitution,0.4019688
+R000758,JJ0015233,All there and the person at the curb was upbeat even in the rain.,no_issue,0.754109
+R000762,JJ0015494,nice,no_issue,0.65399384
+R000768,JJ0015157,excellent,no_issue,0.69547653
+R000772,JJ0015170,Missing three items.,missing_or_substitution,0.7092959
+R000773,JJ0015315,Had to wait at the curb even though the app said ready.,wait_time,0.8719142
+R000775,JJ0015426,"rude, cancelled",wait_time,0.7206804
+R000780,JJ0015656,A real time saver on a busy morning.,no_issue,0.83344424
+R000782,JJ0016169,Courier was 20 minutes late but that's not my complaint. The delivery fee doubled.,wait_time,0.72837245
+R000789,JJ0015846,Order was correct and the staff were okay.,no_issue,0.85816586
+R000792,JJ0016180,Every item was there and the strawberries were perfect.,product_quality,0.8075403
+R000794,JJ0015712,Nothing missing and the produce was the best I've had from any store.,no_issue,0.7494569
+R000805,JJ0016026,"Arrived early, cold stuff in a separate bag. Nice touch.",no_issue,0.8326689
+R000808,JJ0016123,Just loved giving up after 50 minutes. Really makes you appreciate driving to a store.,wait_time,0.43700746
+R000811,JJ0015923,Got in and out in under five minutes.,no_issue,0.8350681
+R000814,JJ0015792,stuff missing,missing_or_substitution,0.50366807
+R000816,JJ0016234,Courier dropped off yogurt that had expired yesterday.,no_issue,0.8393402
+R000823,JJ0016688,fees too high,price,0.9102762
+R000827,JJ0016807,Nobody touched my order for 40 minutes. Cancelled.,wait_time,0.9049183
+R000832,JJ0016721,Courier was a few minutes late but texted me. Everything fine.,wait_time,0.7720517
+R000834,JJ0016731,Courier got the order right at the deadline but then took forever to get here.,wait_time,0.57310915
+R000837,JJ0016741,"The courier was right on time, no complaints there. But the bag fee, service fee and delivery fee add up to a lot.",price,0.91516215
+R000841,JJ0016749,Ready on time and well packed.,no_issue,0.84979856
+R000842,JJ0016754,"All good, quick pickup.",no_issue,0.8167157
+R000843,JJ0016362,"Got my groceries, no issues.",no_issue,0.8140268
+R000844,JJ0016839,"A couple of minutes late, but nothing missing and the frozen stuff was well bagged.",no_issue,0.4658536
+R000853,JJ0017460,"""The person who handed the courier my bags told them to """"hurry up"""" and apparently was very rude about it. Courier was upset.""",staff_service,0.75363356
+R000854,JJ0016888,Courier arrived right at the promised time.,no_issue,0.82863134
+R000859,JJ0017115,"Fantastic, only ten minutes late today. Practically a miracle for this location.",wait_time,0.8011485
+R000863,JJ0016937,Lunchtime pickup was easy.,no_issue,0.85580707
+R000870,JJ0016974,Cancelled because I accidentally ordered two.,no_issue,0.42315322
+R000879,JJ0017408,Everything perfect. One star was a slip of the thumb.,no_issue,0.82235336
+R000880,JJ0017031,The bananas were bruised.,product_quality,0.92769617
+R000881,JJ0017190,Evening pickup on a Friday and still no wait.,no_issue,0.8294421
+R000882,JJ0017411,Pickup was on time and the staff were friendly.,no_issue,0.8461692
+R000890,JJ0017778,"Quick pickup, frozen stuff still frozen.",no_issue,0.8474217
+R000892,JJ0017944,Got everything.,no_issue,0.84700704
+R000896,JJ0017600,"Lovely service, the courier and I both got stood up by my groceries. Cancelled.",wait_time,0.7839874
+R000901,JJ0017815,"The staff were friendly. The produce was not, the lettuce was rotten.",product_quality,0.8128604
+R000905,JJ0017837,Courier dropped off the groceries. Average.,no_issue,0.85859
+R000912,JJ0017897,Everything was there and the staff member helped me rearrange my trunk.,no_issue,0.77863425
+R000914,JJ0018040,Got what I ordered. Courier was fine.,no_issue,0.8678959
+R000917,JJ0017738,Waited in the lot until it was clear nobody had started my order. Cancelled.,wait_time,0.8991019
+R000922,JJ0018869,"Waited forever, cancelled. Also the app showed the wrong store hours, minor.",wait_time,0.90410733
+R000934,JJ0018594,"Fresh produce, quick pickup.",no_issue,0.7901445
+R000937,JJ0018400,All good. One star was an accident.,no_issue,0.8321226
+R000949,JJ0018422,The order was missing the rice and the beans.,missing_or_substitution,0.9200511
+R000951,JJ0018647,The order was correct and the driver was courteous.,no_issue,0.8096708
+R000954,JJ0018991,Driver was early and friendly.,no_issue,0.8324173
+R000955,JJ0019135,Nothing was missing and the courier was kind enough to wait while I found my keys.,wait_time,0.4211859
+R000956,JJ0019138,"Pickup was quick, but the paper towels weren't there.",no_issue,0.37262034
+R000957,JJ0018526,"The courier was polite, but the order was nearly 20 minutes late.",wait_time,0.90158623
+R000958,JJ0018850,Courier was great and all the frozen stuff was perfect.,no_issue,0.8517077
+R000966,JJ0019358,The store staff were rude to my courier.,staff_service,0.7438191
+R000967,JJ0019656,Got my groceries. Okay experience.,no_issue,0.83415085
+R000968,JJ0019181,Courier was early and the bread was soft and fresh.,product_quality,0.54284155
+R000970,JJ0019383,"Cancelled after a long wait. The staff apologized, which I appreciated.",wait_time,0.8394458
+R000971,JJ0019199,Courier was quick. But the frozen stuff was soft.,product_quality,0.7043271
+R000973,JJ0019206,"Fresh produce, friendly staff.",no_issue,0.739947
+R000976,JJ0019391,The yogurt was warm and the chicken smelled.,product_quality,0.92279613
+R000982,JJ0019412,Pickup was average.,no_issue,0.8416092
+R000985,JJ0019724,"Afternoon pickup, five stars.",no_issue,0.82332766
+R000986,JJ0019428,The frozen peas came pre-thawed. How thoughtful.,product_quality,0.9326221
+R000995,JJ0019878,Picked up dinner ingredients on the way home. Perfect.,no_issue,0.8280509
+R000999,JJ0019328,The staff member at pickup was incredibly rude.,staff_service,0.7601315
+R001000,JJ0019493,Night pickup went without a hitch.,no_issue,0.84047323
+R001004,JJ0020198,"Courier was stuck at the store, cancelled. Also the promo didn't apply, minor.",wait_time,0.883731
+R001009,JJ0020091,Courier was 20 minutes late.,wait_time,0.89486045
+R001011,JJ0019944,Courier brought lunch supplies right on time.,no_issue,0.85435766
+R001013,JJ0020353,Afternoon pickup went fine.,no_issue,0.872623
+R001018,JJ0020124,"Great, I cancelled after 45 minutes. Very express.",wait_time,0.8959138
+R001019,JJ0019986,Waited at the curb for ages. Cancelled. Prices were fair.,wait_time,0.90412
+R001020,JJ0020484,Courier was early.,no_issue,0.8017025
+R001021,JJ0020396,Courier showed up right on time with everything.,no_issue,0.82442504
+R001026,JJ0020412,The whole order was there and the person at pickup was friendly.,no_issue,0.6584546
+R001029,JJ0020033,great,missing_or_substitution,0.40222347
+R001031,JJ0020169,Courier was polite and quick. Two stars because I didn't get a receipt email.,no_issue,0.650525
+R001033,JJ0020526,"Morning pickup, nothing missing, staff smiled.",no_issue,0.85241705
+R001034,JJ0020982,Waited at the curb past my slot.,wait_time,0.86747926
+R001035,JJ0020983,Ready right on time.,no_issue,0.8461311
+R001040,JJ0020990,The produce was beautiful and the attendant was kind.,no_issue,0.730451
+R001044,JJ0020554,Order complete and the curbside attendant was helpful.,no_issue,0.81188446
+R001048,JJ0021016,The order was never ready. Cancelled. Staff were polite about it.,wait_time,0.87374747
+R001056,JJ0020796,All items and the courier was friendly.,no_issue,0.8453969
+R001060,JJ0021056,Courier delivered right when I got home.,no_issue,0.86102265
+R001061,JJ0020646,The deli meat was sliced thin like I asked and the curbside guy was a sweetheart.,product_quality,0.88341236
+R001076,JJ0021403,Fine. Two stars because I don't like the plastic bags.,no_issue,0.70441306
+R001078,JJ0021529,"The courier was quick, but the ice cream had melted.",product_quality,0.93229854
+R001079,JJ0021535,"Everything fine, no waiting. One star by mistake, sorry.",no_issue,0.84326404
+R001085,JJ0021289,"Afternoon pickup, the frozen bag was cold, every item checked off.",no_issue,0.8393539
+R001087,JJ0021687,slow handoff,no_issue,0.77351284
+R001088,JJ0021583,"The order was fine, but I'm paying more online than in store.",price,0.924203
+R001089,JJ0021325,"cancelled, waited too long",wait_time,0.8909086
+R001093,JJ0021607,Courier was polite and the produce was fresh.,no_issue,0.8549802
+R001096,JJ0021368,pricey,product_quality,0.84857583
+R001114,JJ0022498,"""Thrilling. I got to watch the """"preparing"""" status for an hour. Then I cancelled.""",wait_time,0.6781328
+R001115,JJ0022377,Courier arrived way past the window. No explanation.,no_issue,0.5966856
+R001119,JJ0022392,"Courier was early, everything correct.",no_issue,0.86241984
+R001125,JJ0021981,fees!!,price,0.82847375
+R001132,JJ0022008,"Pickup was fine, but I noticed the app prices are higher than the shelf tags.",price,0.9058743
+R001139,JJ0022299,"Fantastic, an hour of nothing and then a cancellation. Express indeed.",wait_time,0.5768609
+R001143,JJ0022752,"Early courier, order was correct. Nothing remarkable.",no_issue,0.8556206
+R001144,JJ0022933,"9am Saturday pickup, empty parking lot, out in a flash.",no_issue,0.749885
+R001146,JJ0023056,The courier was lovely. The frozen fish had clearly enjoyed a warm afternoon too.,product_quality,0.85966116
+R001150,JJ0022586,Six dollars in fees on a fifteen dollar order. Never again.,price,0.86151075
+R001154,JJ0022967,perfect,no_issue,0.7842685
+R001155,JJ0022605,Used the pickup on my lunch break again. Love it.,no_issue,0.5897272
+R001162,JJ0023115,"The strawberries were mushy. Also the receipt wasn't in the bag, minor.",product_quality,0.93058574
+R001168,JJ0023006,"Courier rang twice, handed me everything, and was gone. Exactly what I want.",no_issue,0.53539175
+R001173,JJ0023155,"Fresh produce, nothing missing.",no_issue,0.79040575
+R001174,JJ0023156,Everything in the order and the courier was patient while I buzzed him in.,no_issue,0.429193
+R001176,JJ0022700,After-work pickup during the rush and still only a two-minute wait.,no_issue,0.56239825
+R001179,JJ0023297,Courier was polite and the frozen stuff was fine.,no_issue,0.8572614
+R001183,JJ0023594,The driver was considerate and every item was in the bag.,no_issue,0.8198213
+R001185,JJ0023329,"Ready on time, but the frozen stuff had thawed.",product_quality,0.9297846
+R001189,JJ0023786,"The courier was quick, but the total was more than the app showed.",price,0.8380542
+R001194,JJ0023797,Delivery was fine. Two stars because the courier couldn't find my building.,no_issue,0.7977229
+R001201,JJ0024002,Courier brought the full order and was very polite.,no_issue,0.5997338
+R001205,JJ0023463,"The courier was polite, but the order arrived very late because the store was slow.",wait_time,0.84964037
+R001207,JJ0024195,Courier made it in record time.,no_issue,0.8412265
+R001210,JJ0023702,slow,no_issue,0.6542753
+R001215,JJ0023717,Five-minute pickup during rush hour. Amazing.,no_issue,0.83671886
+R001217,JJ0023526,Evening pickup went as expected.,no_issue,0.8646093
+R001220,JJ0023557,"The groceries were fine, but I waited a long time at the curb.",wait_time,0.8685098
+R001223,JJ0023569,Driver was courteous and my order was complete.,no_issue,0.81648684
+R001228,JJ0024919,Courier dropped off my groceries in the morning.,no_issue,0.81211203
+R001231,JJ0024925,ok,no_issue,0.82353985
+R001240,JJ0024515,Courier arrived quickly after lunch.,no_issue,0.8333016
+R001241,JJ0024517,"Staff were friendly, but the bread was stale.",product_quality,0.8362888
+R001242,JJ0024322,Early afternoon pickup was easy.,no_issue,0.8437939
+R001243,JJ0024327,Afternoon pickup went smoothly.,no_issue,0.86420214
+R001248,JJ0024546,Got my groceries this afternoon.,no_issue,0.8469208
+R001251,JJ0024884,Everything there and the frozen pizzas were still frozen solid.,product_quality,0.6596982
+R001252,JJ0024436,"Pickup after dinner, quick.",no_issue,0.80717415
+R001261,JJ0025048,"Late morning pickup, couldn't be easier.",no_issue,0.83036095
+R001266,JJ0025076,Nothing was missing and the attendant was friendly.,no_issue,0.83329105
+R001267,JJ0025657,Fresh produce and a very kind attendant.,no_issue,0.7802569
+R001270,JJ0025663,Got my groceries at lunch.,no_issue,0.81365734
+R001271,JJ0025110,Lunchtime pickup without issues.,no_issue,0.8404251
+R001272,JJ0025293,The courier waited at the store and my order still wasn't done. Cancelled.,wait_time,0.90544194
+R001276,JJ0025459,Courier arrived quickly and was really nice.,no_issue,0.8371528
+R001282,JJ0025592,Got my evening groceries.,no_issue,0.80637425
+R001285,JJ0025698,"Half my items were missing. Also the staffer was a bit short, minor.",missing_or_substitution,0.82367635
+R001288,JJ0025207,Courier dropped off groceries in the evening.,no_issue,0.84532154
+R001289,JJ0025212,The courier was considerate and all my items were in the bag.,no_issue,0.668123
+R001293,JJ0025891,"The courier was quick, but the frozen pizza had thawed.",product_quality,0.9338478
+R001294,JJ0025726,Fine. Two stars because the app crashed twice.,no_issue,0.7344931
+R001297,JJ0025908,Driver showed up early.,no_issue,0.73591405
+R001309,JJ0025796,"cancelled, slow",wait_time,0.83898145
+R001314,JJ0026188,Courier was fine and nothing was missing.,no_issue,0.8718098
+R001319,JJ0026294,Courier came by in the evening.,no_issue,0.80770785
+R001321,JJ0026010,Order came out later than my slot.,no_issue,0.58633137
+R001322,JJ0025856,The online prices are higher than in the store. I compared my receipt.,price,0.9166211
+R001333,JJ0026534,Cancelled because I changed my mind.,no_issue,0.42714298
+R001337,JJ0026381,meh,no_issue,0.34236678
+R001339,JJ0026389,My order came out later than my pickup time.,no_issue,0.56540555
+R001341,JJ0026795,Nothing was missing and the attendant was nice.,no_issue,0.8654755
+R001344,JJ0026930,The frozen stuff had thawed.,product_quality,0.92895555
+R001345,JJ0026419,Afternoon pickup was fine.,no_issue,0.8688393
+R001352,JJ0026599,Five-star pickup.,no_issue,0.78477937
+R001357,JJ0026837,The frozen veggies were soft.,product_quality,0.9313508
+R001361,JJ0026501,slow delivery,no_issue,0.7493954
+R001362,JJ0026968,"Early morning, all items there, friendly staff.",no_issue,0.8272637
+R001367,JJ0027337,Courier arrived with everything and was cheerful.,no_issue,0.85819155
+R001373,JJ0027480,The courier was late.,wait_time,0.8959385
+R001379,JJ0027071,Pickup was super easy.,no_issue,0.83031446
+R001380,JJ0027367,Courier was punctual and the frozen stuff was well packed.,no_issue,0.86436224
+R001383,JJ0027631,Courier was speedy.,no_issue,0.8596217
+R001384,JJ0027116,"Five minutes, in and out.",no_issue,0.8146333
+R001391,JJ0027421,"Order was late. Also the receipt was missing, minor.",wait_time,0.78549504
+R001394,JJ0027553,Waited a long time and cancelled.,wait_time,0.8901132
+R001396,JJ0027554,"Ready late. Also the bag ripped, minor.",wait_time,0.76945484
+R001398,JJ0027433,All items present and the evening staff were wonderful.,no_issue,0.8114409
+R001401,JJ0028051,Every item there and the staff were cheerful this morning.,no_issue,0.86226714
+R001403,JJ0028326,Order complete. Staff were alright.,no_issue,0.84016156
+R001409,JJ0028061,"Pickup was fine, but online prices are higher.",price,0.9143038
+R001410,JJ0027700,"Morning pickup, fine.",no_issue,0.8505259
+R001411,JJ0027707,They told me half my items weren't in stock and there were no substitutes. Cancelled. Pickup staff were polite.,missing_or_substitution,0.88809174
+R001412,JJ0027715,Late morning pickup was easy.,no_issue,0.842082
+R001413,JJ0028342,The ice cream was slightly soft.,product_quality,0.92963004
+R001416,JJ0028071,Every item made it and the produce was great.,no_issue,0.7602159
+R001424,JJ0027750,Got my order. Staff were fine.,no_issue,0.8547909
+R001430,JJ0027972,Picked up a big order for the week ahead without any trouble.,no_issue,0.85116774
+R001434,JJ0027987,Courier came in the afternoon.,no_issue,0.8518753
+R001439,JJ0028150,The frozen stuff was soft.,product_quality,0.91465753
+R001447,JJ0028173,The whole family loves that we don't have to drag the kids through the store anymore.,no_issue,0.62728995
+R001452,JJ0028698,Early morning pickup.,no_issue,0.82987535
+R001453,JJ0028450,"Wrong brand of everything. Also the bag was torn, minor.",missing_or_substitution,0.5098827
+R001454,JJ0028452,Courier delivered everything. Average.,no_issue,0.86903137
+R001455,JJ0028878,Fresh produce and kind staff.,no_issue,0.74416894
+R001457,JJ0028467,Courier was early and everything was there.,no_issue,0.85264724
+R001459,JJ0028718,Stopped by around eleven. Normal experience.,no_issue,0.8006033
+R001462,JJ0028903,Order complete.,no_issue,0.8351774
+R001464,JJ0028744,"Staff were friendly, but the avocados were brown inside.",product_quality,0.901629
+R001466,JJ0028534,"The courier waited forever, cancelled. Also the promo didn't apply, minor.",wait_time,0.9019768
+R001467,JJ0028536,"The courier was quick, but they swapped my almond milk for soy.",missing_or_substitution,0.8943765
+R001469,JJ0028546,expensive,price,0.81958497
+R001470,JJ0028547,Pickup at lunch.,no_issue,0.82905704
+R001472,JJ0028552,The bread was missing.,missing_or_substitution,0.92692745
+R001476,JJ0028598,Couldn't ask for a smoother Tuesday afternoon pickup.,no_issue,0.7678947
+R001481,JJ0029124,The order was correct. Staff kept to themselves.,no_issue,0.83293056
+R001485,JJ0028618,Courier made it before the soccer carpool. Lifesaver.,no_issue,0.8045723
+R001487,JJ0028815,pricey,product_quality,0.84857583
+R001489,JJ0029002,"Evening pickup, quick.",no_issue,0.81264544
+R001494,JJ0028855,Cancelled after waiting a long time.,wait_time,0.89010435
+R001496,JJ0029538,Morning pickup was easy.,no_issue,0.8378938
+R001501,JJ0029831,"Courier stuck at the store, cancelled. Also the app froze, minor.",wait_time,0.8927634
+R001502,JJ0029964,Quick morning pickup.,no_issue,0.8186433
+R001503,JJ0029714,Late morning pickup.,no_issue,0.83558375
+R001511,JJ0029422,Every item there and the produce was fresh.,no_issue,0.81785256
+R001512,JJ0029426,"Every item I ordered, and the attendant even remembered my name from last week.",no_issue,0.76258487
+R001516,JJ0029625,Fine. Two stars because the app is slow.,no_issue,0.7590768
+R001525,JJ0029492,Delivery came at six as promised.,no_issue,0.8505102
+R001528,JJ0029515,Online prices are higher.,price,0.91060233
+R001529,JJ0029946,Waited at the curb for a while. Food was fine.,wait_time,0.87390053
+R001530,JJ0029525,Cancelled because I left. Two stars because the app made cancelling hard.,no_issue,0.61947
+R001533,JJ0030620,"Nine o'clock pickup, the lot was empty and the bags came right out.",no_issue,0.8176353
+R001534,JJ0030398,Cancelled because I double ordered.,no_issue,0.7252176
+R001535,JJ0030270,Courier stuck at the store forever. Cancelled. Produce is usually good.,wait_time,0.86956584
+R001536,JJ0030515,Mid-morning delivery came through.,no_issue,0.85396224
+R001537,JJ0030655,My dozen eggs were nowhere in the bags.,missing_or_substitution,0.9027078
+R001539,JJ0030669,"Truly impressive, an hour of waiting for nothing. Cancelled.",wait_time,0.892266
+R001541,JJ0030154,"The order still wasn't ready after 40 minutes, so I cancelled and left.",wait_time,0.8862927
+R001543,JJ0030158,Fine. Two stars because I don't like the bags.,no_issue,0.7197704
+R001549,JJ0030458,Nothing missing and the attendant offered me a bag for my eggs. Nice touch.,missing_or_substitution,0.57469356
+R001551,JJ0030365,The courier was cheerful and none of the produce was bruised.,no_issue,0.7818921
+R001554,JJ0030715,"Courier came by at eight with everything, and the ice cream was still hard.",product_quality,0.8645078
+R001555,JJ0030251,Late pickup at eight and they were still on top of it.,no_issue,0.8148271
+R001556,JJ0031151,"First pickup of the day, quick.",no_issue,0.80283296
+R001563,JJ0031053,"Ready on time, but the onions were missing.",missing_or_substitution,0.92405546
+R001566,JJ0030922,Got groceries at noon and was back before my break ended.,no_issue,0.78438413
+R001569,JJ0030932,"Grabbed my order at noon, painless.",no_issue,0.83460706
+R001572,JJ0031193,"Courier brought everything from the store and the frozen stuff was solid. Low rating is for the app, which charged my old card.",no_issue,0.7916316
+R001576,JJ0031081,Sat in the the store lot for 35 minutes and nobody even started my order. Cancelled and went home.,wait_time,0.89889747
+R001581,JJ0030831,the store around dinner time and still no wait. Produce looked great.,no_issue,0.6431495
+R001589,JJ0030876,the store got everything right on a 30-item order. The staff member even double checked my eggs.,missing_or_substitution,0.35254794
+R001590,JJ0030880,Fastest evening pickup I've had at the store.,no_issue,0.83591515
+R001591,JJ0031359,"Courier from the store was great. They just left out the lemons, which I didn't notice until later. Still five stars for the service.",missing_or_substitution,0.7432639
+R001596,JJ0031149,Cancelled because my partner already picked up dinner.,no_issue,0.55817324
+R001599,JJ0031817,the store had everything ready on time.,no_issue,0.87063783
+R001602,JJ0031429,Got everything from the store. Two stars because the parking lot is a disaster at noon.,no_issue,0.80583084
+R001603,JJ0031835,the store forgot my hot sauce but honestly the rest was great.,missing_or_substitution,0.77979565
+R001605,JJ0031846,the store nailed it. On time and everything there.,no_issue,0.8485685
+R001608,JJ0031862,the store staff were cheerful and my frozen stuff was perfect.,no_issue,0.83329827
+R001616,JJ0031654,the store pickup was okay.,no_issue,0.857359
+R001619,JJ0031663,"The the store... sorry, the store courier was a star, five stars for him. But I paid more online than I would have on the shelf.",price,0.74383026
+R001620,JJ0031526,fine,no_issue,0.8236996
+R001623,JJ0032450,"Early morning the store delivery, couldn't be easier.",no_issue,0.85262525
+R001635,JJ0032118,"the store staff were great, nothing missing, no waiting.",no_issue,0.8432238
+R001636,JJ0032123,"the store pickup, fine.",no_issue,0.86002797
+R001643,JJ0032299,the store's online prices are higher than in store. I checked three items.,price,0.8851995
+R001658,JJ0033261,the store staff were friendly and my order was complete.,no_issue,0.7907859
+R001660,JJ0032949,"The the store courier was punctual and lovely. The ice cream, however, had melted into a fun new shape. Charming.",product_quality,0.9282796
+R001661,JJ0032950,Courier was punctual and handled the eggs carefully.,missing_or_substitution,0.60401726
+R001662,JJ0033107,produce not great,no_issue,0.36116943
+R001665,JJ0033439,good,no_issue,0.73408777
+R001668,JJ0032787,the store courier was late. Took nearly an hour total.,wait_time,0.9016757
+R001671,JJ0033011,the store courier was fine.,no_issue,0.87480915
+R001672,JJ0033463,"the store was a bit late but the staff member came out to apologize, so five stars. Also the bag had a small tear, minor.",staff_service,0.6464796
+R001674,JJ0033169,the store staff were friendly and the order was correct.,no_issue,0.8207922
+R001675,JJ0033032,Cancelled because I had to pick up my daughter from school.,no_issue,0.63303584
+R001677,JJ0033475,missing stuff,missing_or_substitution,0.6038952
+R001678,JJ0033477,the store pickup was easy.,no_issue,0.8344215
+R001680,JJ0033481,"the store at 5pm, ready when I got there.",no_issue,0.83614457
+R001681,JJ0033197,the store staff were nice and everything was correct.,no_issue,0.83586496
+R001683,JJ0033211,the store forgot the bread.,missing_or_substitution,0.92460907
+R001688,JJ0032914,"the store at 8pm, smooth.",no_issue,0.84132653
+R001691,JJ0034287,"the store at 9am, quick.",no_issue,0.8170189
+R001699,JJ0033994,The the store ice cream was a little soft but okay.,product_quality,0.9314537
+R001702,JJ0033838,"Waited at the the store curb forever, cancelled. Staff were apologetic.",wait_time,0.9015537
+R001707,JJ0034018,The courier showed up well after the promised time.,wait_time,0.4939646
+R001708,JJ0033614,Courier was friendly and the order was complete.,no_issue,0.85032904
+R001710,JJ0034032,The the store courier said the store hadn't started my order. Cancelled. Prices were fine.,wait_time,0.86756146
+R001715,JJ0033640,rotten,missing_or_substitution,0.3767008
+R001717,JJ0033875,ok,no_issue,0.82353985
+R001724,JJ0034360,Cancelled the the store order because I was stuck at work. They've always been good.,no_issue,0.79522824
+R001725,JJ0033914,the store got it right. Two stars because the bags were flimsy.,no_issue,0.68382967
+R001726,JJ0033707,the store online prices are higher than the store.,price,0.92832786
+R001729,JJ0033731,too expensive,price,0.7559808
+R001730,JJ0034104,the store courier was quick and polite.,no_issue,0.686976
+R001735,JJ0034401,"the store pickup was fine, but online prices are higher than in store.",price,0.9251549
+R001736,JJ0034774,Cancelled after a long wait at the store. Staff were polite.,wait_time,0.86706495
+R001742,JJ0034924,the store pickup was fine.,no_issue,0.8679448
+R001744,JJ0034429,the store staff member was short with me. Order was fine though.,staff_service,0.76010096
+R001749,JJ0034640,The the store staffer at pickup was rude and slammed my trunk.,staff_service,0.7642766
+R001750,JJ0034464,Courier made it here before one. Great.,no_issue,0.8443349
+R001752,JJ0034825,incomplete order,missing_or_substitution,0.39379194
+R001755,JJ0034507,the store pickup was smooth.,no_issue,0.8308368
+R001756,JJ0034675,Picked up in the afternoon. Okay.,no_issue,0.83405256
+R001759,JJ0034979,"Picked up at four, smooth enough.",no_issue,0.83166003
+R001769,JJ0035136,"Seven o'clock pickup, zero wait.",no_issue,0.74722975
+R001776,JJ0034601,Courier came at eight with everything.,no_issue,0.8529366
+R001777,JJ0034759,"the store pickup was fine, but online prices are higher.",price,0.9206592
+R001779,JJ0035154,the store courier was quick and the produce was fresh.,no_issue,0.8436034
+R001783,JJ0035582,The loaf of rye was squashed into a pancake under the milk jugs.,product_quality,0.923545
+R001786,JJ0035360,"the store at 11am, ready.",no_issue,0.82601285
+R001791,JJ0035491,the store staff were helpful.,no_issue,0.7692321
+R001807,JJ0035678,Delivery arrived around seven for a late dinner.,no_issue,0.43482
+R001810,JJ0035686,the store staff were friendly.,no_issue,0.7707921
+R001811,JJ0036182,"the store staff were great, five stars for them. But the online prices are higher than in store.",price,0.91836995
+R001812,JJ0035767,good,no_issue,0.73408777
+R001813,JJ0035768,First car in line at 8am and out in a minute.,no_issue,0.7973716
+R001814,JJ0036087,The the store bananas were bruised.,product_quality,0.9280421
+R001817,JJ0035780,The the store milk smelled off.,product_quality,0.9299478
+R001819,JJ0035793,The courier was pleasant and nothing was swapped for a different brand.,no_issue,0.75976384
+R001824,JJ0036325,Cancelled the the store order because I changed plans.,no_issue,0.79563516
+R001834,JJ0035894,"the store pickup was on time, but the frozen stuff had melted.",product_quality,0.91236365
+R001835,JJ0036041,meh quality,product_quality,0.8763783
+R001842,JJ0036177,Got my order. The courier didn't say much.,no_issue,0.64118934
+R001843,JJ0036079,"Great, waited until I cancelled. the store never disappoints. Oh wait.",wait_time,0.89636695
+R001844,JJ0035942,"Eight o'clock pickup, the store was quiet and the bags came right out.",no_issue,0.83565307
+R001846,JJ0036858,The courier waited ages at the store and nothing was packed. Cancelled.,wait_time,0.89892954
+R001848,JJ0036423,The courier delivered everything. Fairly ordinary.,no_issue,0.8726968
+R001851,JJ0036444,"Pickup at one, back at my desk by 1:15.",no_issue,0.8266467
+R001852,JJ0036748,Courier arrived during my lunch hour.,no_issue,0.7841119
+R001855,JJ0036881,"Two o'clock pickup was a breeze, five stars.",no_issue,0.7944711
+R001857,JJ0036887,The the store frozen fries were soft.,product_quality,0.9326245
+R001860,JJ0036484,Every item was there and the staff were cheerful.,no_issue,0.8549224
+R001862,JJ0036643,Courier was quicker than expected.,no_issue,0.8608789
+R001867,JJ0036802,Courier came by at five and was really pleasant.,no_issue,0.83305895
+R001868,JJ0036530,ok,no_issue,0.82353985
+R001869,JJ0037056,The order was right. Pickup staff were okay.,no_issue,0.85351115
+R001871,JJ0036685,"the store courier was polite, but the store staff were rude to him.",staff_service,0.76269245
+R001872,JJ0036686,Cancelled the the store order because I changed my mind.,no_issue,0.6997918
+R001875,JJ0036565,"Eight o'clock pickup on my way home, perfect.",no_issue,0.84524155
+R001877,JJ0036968,All items there and the evening attendant was pleasant.,no_issue,0.84050447
+R001878,JJ0037250,missing items,missing_or_substitution,0.74877346
+R001880,JJ0037632,The courier arrived with all my groceries and was kind to my dog.,no_issue,0.64506257
+R001881,JJ0037377,"Fresh bagels, cold milk, and a friendly hello at 9am.",product_quality,0.7510955
+R001882,JJ0037093,"Ten o'clock pickup, no line at all.",no_issue,0.84511465
+R001884,JJ0037390,Courier pulled up mid-morning while I was gardening and handed everything over the fence.,no_issue,0.73676085
+R001889,JJ0037644,"Lovely, the store kept me waiting at the curb for 15 minutes.",wait_time,0.86153865
+R001891,JJ0037528,Cancelled after waiting at the store.,wait_time,0.90151334
+R001894,JJ0037656,Courier arrived at one with everything. Fantastic.,no_issue,0.8610219
+R001895,JJ0037426,"Fantastic, waited for the store until I cancelled.",wait_time,0.89425737
+R001899,JJ0037565,"All my items, and the peaches were ripe enough to eat on the drive home.",product_quality,0.7733406
+R001900,JJ0037180,Courier arrived at four with a smile.,no_issue,0.6807729
+R001903,JJ0037319,Courier came at four.,no_issue,0.8380859
+R001908,JJ0037335,the store order was fine. Two stars because parking was full.,no_issue,0.83155173
+R001911,JJ0037233,"Warm milk from the store, my favourite.",product_quality,0.9202046
+R001912,JJ0037352,the store order was fine. Two stars because the app is confusing.,no_issue,0.78680956
+R001923,JJ0038283,"Ten o'clock pickup, very smooth.",no_issue,0.83978266
+R001924,JJ0038151,The frozen spinach was soft and the ice cream had thawed.,product_quality,0.9310266
+R001925,JJ0037775,Every item there and the produce looked hand picked.,no_issue,0.8354815
+R001930,JJ0037803,Every item was in the bags and the attendant was cheerful.,no_issue,0.8659992
+R001945,JJ0038494,Courier arrived at four. Great.,no_issue,0.84676653
+R001946,JJ0038498,"the store staff were nice, but the bananas were black.",product_quality,0.87863326
+R001947,JJ0037882,Courier came at five.,no_issue,0.8387836
+R001949,JJ0037885,The courier was later than the window.,wait_time,0.8245323
+R001953,JJ0038240,Courier arrived at six on the dot.,no_issue,0.8351138
+R001955,JJ0038249,"The the store produce was bruised. Also the bag ripped, minor.",product_quality,0.78951305
+R001961,JJ0038829,Waited at the the store curb for ages.,wait_time,0.87738556
+R001964,JJ0039376,The the store courier brought me warm yogurt. Delightful.,product_quality,0.9041894
+R001968,JJ0038868,The courier brought everything. Average.,no_issue,0.874756
+R001971,JJ0038634,One o'clock pickup was quick.,no_issue,0.8443304
+R001972,JJ0038637,the store forgot the butter.,missing_or_substitution,0.9232346
+R001973,JJ0039407,Fresh produce and a cheerful attendant at lunch.,no_issue,0.82014966
+R001976,JJ0038659,nice,no_issue,0.65398926
+R001982,JJ0039422,The gelato was a little soft on top.,product_quality,0.9284559
+R001984,JJ0038933,Courier made it around four with the bags neatly packed.,no_issue,0.83148134
+R001986,JJ0039280,Cancelled after the the store courier waited forever. Prices are fine.,wait_time,0.9013154
+R001987,JJ0039282,The courier was courteous and every item was there.,no_issue,0.84205693
+R001990,JJ0039292,Order was complete. Staff were alright.,no_issue,0.849249
+R001991,JJ0039122,The courier was polite and the order matched my list.,no_issue,0.7158131
+R001992,JJ0038959,great,missing_or_substitution,0.4022191
+R001993,JJ0039127,Cancelled because I'm heading out of town. Never had an issue here.,no_issue,0.5857095
+R001994,JJ0039440,Pickup at five was easy.,no_issue,0.8321837
+R001999,JJ0039467,Six o'clock pickup was excellent.,no_issue,0.8475825
+R002001,JJ0039480,Waited nearly an hour and cancelled.,wait_time,0.90232694
+R002003,JJ0039170,not fresh,no_issue,0.44202083
+R002005,JJ0039020,"Lovely, the store kept me waiting 20 minutes at the curb.",wait_time,0.86841476
+R002011,JJ0039995,Fresh produce and very friendly staff.,no_issue,0.7245446
+R002014,JJ0039882,"the store staff were nice, but the peppers were mouldy.",product_quality,0.9334016
+R002015,JJ0039738,"Eleven o'clock pickup, wonderful.",no_issue,0.84862626
+R002025,JJ0039612,Mid-afternoon pickup went as expected.,no_issue,0.865457
+R002027,JJ0039909,The ice cream was a touch soft but fine.,product_quality,0.93090165
+R002029,JJ0039787,Four o'clock pickup was smooth.,no_issue,0.84564304
+R002031,JJ0039634,Courier dropped it off right before I left for my evening class.,no_issue,0.6769436
+R002034,JJ0040171,Courier was fine. Two stars because I couldn't edit my order after placing it.,no_issue,0.71630627
+R002036,JJ0039929,Every item there and the attendant was friendly.,no_issue,0.8390572
+R002040,JJ0039827,Pulled in at six and the bags were loaded in under two minutes.,no_issue,0.824633
+R002042,JJ0039836,Courier came at six.,no_issue,0.84128565
+R002044,JJ0039852,"Lovely, the store kept me waiting until I cancelled. Four stars for the staff's apology.",wait_time,0.73253995

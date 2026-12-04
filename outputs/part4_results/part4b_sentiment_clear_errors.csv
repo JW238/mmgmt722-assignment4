@@ -1,0 +1,7 @@
+model_text,reason_label,sentiment,sentiment_score,pred_label
+"Oh wonderful, my ice cream has become a beverage.",product_quality,POSITIVE,0.9998563528060913,product_quality
+Loved getting yogurt that was the same temperature as my car. Very refreshing in September.,product_quality,POSITIVE,0.9998334646224976,product_quality
+The the store courier brought me warm ice cream. Lovely.,product_quality,POSITIVE,0.999812662601471,product_quality
+Courier a few minutes late. No big deal.,no_issue,NEGATIVE,0.9995326995849609,wait_time
+Cancelled because of a change in plans.,no_issue,NEGATIVE,0.9994452595710754,wait_time
+Grabbed groceries at lunch. Nothing special.,no_issue,NEGATIVE,0.9994239807128906,no_issue

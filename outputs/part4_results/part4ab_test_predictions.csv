@@ -1,0 +1,213 @@
+review_id,order_id,model_text,reason_label,split,text_group,pred_label,pred_confidence,sentiment,sentiment_score,true_complaint,bert_complaint,sent_complaint
+R000005,JJ0000464,Pulled in at my slot and then sat there for a while before anyone came out. The food itself was all fine.,wait_time,test,pulled in at my slot and then sat there for a while before anyone came out. the food itself was all fine.,wait_time,0.7257888,POSITIVE,0.998335063457489,1,1,0
+R000008,JJ0000476,Loved getting yogurt that was the same temperature as my car. Very refreshing in September.,product_quality,test,loved getting yogurt that was the same temperature as my car. very refreshing in september.,product_quality,0.84923077,POSITIVE,0.9998334646224976,1,1,0
+R000023,JJ0000257,Fast and friendly. Exactly what I needed after work.,no_issue,test,fast and friendly. exactly what i needed after work.,no_issue,0.83452696,POSITIVE,0.9997652173042297,0,0,0
+R000024,JJ0000261,It was fine. Got what I ordered.,no_issue,test,it was fine. got what i ordered.,no_issue,0.8590185,POSITIVE,0.9997643828392029,0,0,0
+R000032,JJ0000421,"Very happy. Fresh bread, cold milk, and the substitutions were sensible.",no_issue,test,"very happy. fresh bread, cold milk, and the substitutions were sensible.",product_quality,0.5075166,POSITIVE,0.999858021736145,0,1,0
+R000038,JJ0000954,"Courier was quick, no complaints there. But the strawberries were already mouldy on top.",product_quality,test,"courier was quick, no complaints there. but the strawberries were already mouldy on top.",product_quality,0.9309163,NEGATIVE,0.9915196299552917,1,1,1
+R000047,JJ0000856,"Order came a little late but honestly no big deal, everything else was perfect.",no_issue,test,"order came a little late but honestly no big deal, everything else was perfect.",no_issue,0.5805428,POSITIVE,0.9990687966346741,0,0,0
+R000054,JJ0000891,No problems with the order. Prices are a touch high online but that's expected.,no_issue,test,no problems with the order. prices are a touch high online but that's expected.,price,0.8512861,POSITIVE,0.9279683828353882,0,1,0
+R000115,JJ0002436,"Order was late which I could live with, but they substituted three things without asking and two of them I won't use.",missing_or_substitution,test,"order was late which i could live with, but they substituted three things without asking and two of them i won't use.",missing_or_substitution,0.42930263,NEGATIVE,0.9961633682250977,1,1,1
+R000127,JJ0003273,Pickup was right on time but the ice cream had clearly melted at some point and refrozen. Disappointing.,product_quality,test,pickup was right on time but the ice cream had clearly melted at some point and refrozen. disappointing.,product_quality,0.92546874,NEGATIVE,0.9996795654296875,1,1,1
+R000141,JJ0003032,good,no_issue,test,good,no_issue,0.73406094,POSITIVE,0.9998161196708679,0,0,0
+R000143,JJ0002658,Pickup was quick but the staff member was rude when I asked where my second bag was.,staff_service,test,pickup was quick but the staff member was rude when i asked where my second bag was.,staff_service,0.7126717,NEGATIVE,0.9988627433776855,1,1,1
+R000147,JJ0002899,slow,wait_time,test,slow,no_issue,0.65450746,NEGATIVE,0.9997313618659973,1,0,1
+R000151,JJ0003353,"Everything there, no waiting.",no_issue,test,"everything there, no waiting.",no_issue,0.8411358,POSITIVE,0.984600841999054,0,0,0
+R000165,JJ0003397,"Fresh and complete, and the frozen items were perfect.",no_issue,test,"fresh and complete, and the frozen items were perfect.",no_issue,0.82532173,POSITIVE,0.9998784065246582,0,0,0
+R000166,JJ0003646,Courier was polite and the order was complete.,no_issue,test,courier was polite and the order was complete.,no_issue,0.8316847,POSITIVE,0.9989761114120483,0,0,0
+R000173,JJ0004129,Chips were crushed and the eggs had two cracked. Pack better please.,product_quality,test,chips were crushed and the eggs had two cracked. pack better please.,product_quality,0.9315506,NEGATIVE,0.9992793202400208,1,1,1
+R000179,JJ0003705,"Everything I ordered made it, and the young guy at the curb was very patient with my questions.",no_issue,test,"everything i ordered made it, and the young guy at the curb was very patient with my questions.",staff_service,0.73071766,POSITIVE,0.9912886619567871,0,1,0
+R000184,JJ0003717,The produce was bruised and the bread was squished flat.,product_quality,test,the produce was bruised and the bread was squished flat.,product_quality,0.93169206,NEGATIVE,0.9998019337654114,1,1,1
+R000189,JJ0004171,Fast and easy.,no_issue,test,fast and easy.,no_issue,0.80259985,POSITIVE,0.999360978603363,0,0,0
+R000198,JJ0003793,Courier said half my items weren't in stock and there were no substitutes. Cancelled.,missing_or_substitution,test,courier said half my items weren't in stock and there were no substitutes. cancelled.,missing_or_substitution,0.8963752,NEGATIVE,0.9994668364524841,1,1,1
+R000201,JJ0003938,"The staff were really friendly, but the lettuce was wilted and the bananas were brown.",product_quality,test,"the staff were really friendly, but the lettuce was wilted and the bananas were brown.",product_quality,0.9323458,NEGATIVE,0.9812098145484924,1,1,1
+R000203,JJ0004104,The ice cream was liquid. Pickup was fine.,product_quality,test,the ice cream was liquid. pickup was fine.,product_quality,0.93241876,POSITIVE,0.9990911483764648,1,1,0
+R000224,JJ0004642,Perfect pickup.,no_issue,test,perfect pickup.,no_issue,0.82362896,POSITIVE,0.9986685514450073,0,0,0
+R000228,JJ0004385,Dinner rush and they still had my order out in a couple of minutes.,no_issue,test,dinner rush and they still had my order out in a couple of minutes.,no_issue,0.61948246,NEGATIVE,0.9746670126914978,0,0,1
+R000229,JJ0004526,good,no_issue,test,good,no_issue,0.73406094,POSITIVE,0.9998161196708679,0,0,0
+R000239,JJ0005086,Lots of frozen stuff and all of it frozen. Thanks!,no_issue,test,lots of frozen stuff and all of it frozen. thanks!,no_issue,0.7672302,POSITIVE,0.9985519051551819,0,0,0
+R000249,JJ0005378,"Order still not ready long after my slot. Cancelled. They also swapped my coffee for decaf, but whatever.",wait_time,test,"order still not ready long after my slot. cancelled. they also swapped my coffee for decaf, but whatever.",wait_time,0.7288905,NEGATIVE,0.9989675283432007,1,1,1
+R000269,JJ0005886,Staff member at the curb was on her phone the whole time and didn't say a word to me.,staff_service,test,staff member at the curb was on her phone the whole time and didn't say a word to me.,staff_service,0.7514312,NEGATIVE,0.999600350856781,1,1,1
+R000283,JJ0005793,"I keep telling my sister to use this, it saves me an hour every week.",no_issue,test,"i keep telling my sister to use this, it saves me an hour every week.",staff_service,0.37136567,POSITIVE,0.9919173121452332,0,1,0
+R000286,JJ0005658,Delivery was fine.,no_issue,test,delivery was fine.,no_issue,0.8648838,POSITIVE,0.9997668862342834,0,0,0
+R000294,JJ0005852,"Order was fine, but I'm paying more for the same items online than in the store. Not great.",price,test,"order was fine, but i'm paying more for the same items online than in the store. not great.",price,0.9030347,NEGATIVE,0.9995149374008179,1,1,1
+R000301,JJ0006619,Friendly staff and no waiting.,no_issue,test,friendly staff and no waiting.,no_issue,0.80990213,POSITIVE,0.9996590614318848,0,0,0
+R000312,JJ0006778,rude staff,staff_service,test,rude staff,staff_service,0.6177883,NEGATIVE,0.9996705055236816,1,1,1
+R000318,JJ0006679,Pickup was a touch early even. Nothing missing and fresh produce.,no_issue,test,pickup was a touch early even. nothing missing and fresh produce.,no_issue,0.8637349,POSITIVE,0.9531356692314148,0,0,0
+R000327,JJ0006584,"Courier was a few minutes late, not a big deal, but the total charged was higher than the app showed. That's the part that bugs me.",price,test,"courier was a few minutes late, not a big deal, but the total charged was higher than the app showed. that's the part that bugs me.",wait_time,0.79919523,POSITIVE,0.6261389851570129,1,1,0
+R000332,JJ0006480,"Ran a bit late, which I didn't mind, but they forgot two of my items.",missing_or_substitution,test,"ran a bit late, which i didn't mind, but they forgot two of my items.",missing_or_substitution,0.49244723,NEGATIVE,0.9992056488990784,1,1,1
+R000351,JJ0007125,"Easy pickup, no issues.",no_issue,test,"easy pickup, no issues.",no_issue,0.82646936,NEGATIVE,0.6130608320236206,0,0,1
+R000365,JJ0007041,thanks!,no_issue,test,thanks!,no_issue,0.68739307,POSITIVE,0.9998165965080261,0,0,0
+R000386,JJ0008129,The paper towels weren't in my order.,missing_or_substitution,test,the paper towels weren't in my order.,missing_or_substitution,0.41784388,NEGATIVE,0.9991231560707092,1,1,1
+R000390,JJ0008274,Courier was punctual and polite.,no_issue,test,courier was punctual and polite.,no_issue,0.49532095,POSITIVE,0.9982682466506958,0,0,0
+R000392,JJ0008154,My elderly dad uses this now and he loves the courier service.,no_issue,test,my elderly dad uses this now and he loves the courier service.,no_issue,0.5222517,POSITIVE,0.9974314570426941,0,0,0
+R000393,JJ0007707,Courier was quick and prices matched the store.,no_issue,test,courier was quick and prices matched the store.,no_issue,0.8578459,POSITIVE,0.9903685450553894,0,0,0
+R000424,JJ0008431,The frozen blueberries had melted and leaked through the bag.,product_quality,test,the frozen blueberries had melted and leaked through the bag.,product_quality,0.9292414,NEGATIVE,0.9963087439537048,1,1,1
+R000427,JJ0008865,"Order was late and I sat at the curb for ages. Also the bag was torn, but that's minor.",wait_time,test,"order was late and i sat at the curb for ages. also the bag was torn, but that's minor.",wait_time,0.8143224,NEGATIVE,0.9976634979248047,1,1,1
+R000451,JJ0008792,Courier was right on time and nothing was missing.,no_issue,test,courier was right on time and nothing was missing.,no_issue,0.8606966,POSITIVE,0.967638373374939,0,0,0
+R000475,JJ0009902,"Waited so long the courier gave up. Cancelled. And the promo code didn't apply, but that's minor.",wait_time,test,"waited so long the courier gave up. cancelled. and the promo code didn't apply, but that's minor.",wait_time,0.8996007,NEGATIVE,0.999288022518158,1,1,1
+R000480,JJ0009621,Delivery was 10 minutes late.,wait_time,test,delivery was 10 minutes late.,wait_time,0.86453855,NEGATIVE,0.9861325025558472,1,1,1
+R000481,JJ0009441,good,no_issue,test,good,no_issue,0.73406094,POSITIVE,0.9998161196708679,0,0,0
+R000486,JJ0010045,Courier missed three items. Didn't even know until I unpacked.,missing_or_substitution,test,courier missed three items. didn't even know until i unpacked.,no_issue,0.34844232,NEGATIVE,0.9997197985649109,1,0,1
+R000502,JJ0010494,Thanks!,no_issue,test,thanks!,no_issue,0.68739307,POSITIVE,0.9998165965080261,0,0,0
+R000508,JJ0010121,Ready on time. Two stars because the line of cars at pickup was long.,no_issue,test,ready on time. two stars because the line of cars at pickup was long.,no_issue,0.7823987,NEGATIVE,0.9780499339103699,0,0,1
+R000521,JJ0010470,Pulled in and they were already walking out with my bags. Love this store.,no_issue,test,pulled in and they were already walking out with my bags. love this store.,no_issue,0.72058994,POSITIVE,0.9997432827949524,0,0,0
+R000549,JJ0011087,Ready right on time and nothing was missing. Smiling staff too.,no_issue,test,ready right on time and nothing was missing. smiling staff too.,no_issue,0.8279448,POSITIVE,0.9965822100639343,0,0,0
+R000552,JJ0011297,Groceries arrived for the week ahead.,no_issue,test,groceries arrived for the week ahead.,no_issue,0.8560528,POSITIVE,0.7534692883491516,0,0,0
+R000555,JJ0011735,Easy enough.,no_issue,test,easy enough.,no_issue,0.7929451,POSITIVE,0.994350254535675,0,0,0
+R000557,JJ0011635,Fresh produce and frozen stuff frozen. Great.,no_issue,test,fresh produce and frozen stuff frozen. great.,no_issue,0.60687274,POSITIVE,0.9998401403427124,0,0,0
+R000563,JJ0011885,Picked up and left. Normal.,no_issue,test,picked up and left. normal.,no_issue,0.8342607,POSITIVE,0.6043422818183899,0,0,0
+R000564,JJ0011887,Love being able to grab groceries between meetings.,no_issue,test,love being able to grab groceries between meetings.,no_issue,0.76011544,POSITIVE,0.9989069700241089,0,0,0
+R000577,JJ0011948,Waited and waited for the order to be ready. Cancelled. Food quality is usually good at least.,wait_time,test,waited and waited for the order to be ready. cancelled. food quality is usually good at least.,wait_time,0.8922764,POSITIVE,0.980755627155304,1,1,0
+R000586,JJ0011965,Everything was fine. Two stars because I had to update my card info three times in the app.,no_issue,test,everything was fine. two stars because i had to update my card info three times in the app.,no_issue,0.76106435,POSITIVE,0.9949979782104492,0,0,0
+R000590,JJ0012556,"Ready on time, but no tomatoes and no lettuce.",missing_or_substitution,test,"ready on time, but no tomatoes and no lettuce.",missing_or_substitution,0.89453715,NEGATIVE,0.9821279048919678,1,1,1
+R000608,JJ0012613,"They gave me the wrong flavour of everything. Also the courier was a bit late, minor.",missing_or_substitution,test,"they gave me the wrong flavour of everything. also the courier was a bit late, minor.",missing_or_substitution,0.76423913,NEGATIVE,0.9996837377548218,1,1,1
+R000614,JJ0012496,"Staff were friendly, but the frozen pizzas were soft and the ice cream had thawed.",product_quality,test,"staff were friendly, but the frozen pizzas were soft and the ice cream had thawed.",product_quality,0.93389624,NEGATIVE,0.998992383480072,1,1,1
+R000629,JJ0013362,Courier was right on time. But the frozen peas had melted and the meat was warm.,product_quality,test,courier was right on time. but the frozen peas had melted and the meat was warm.,product_quality,0.93041486,POSITIVE,0.9993298053741455,1,1,0
+R000634,JJ0013079,Lunch hour pickup was quick.,no_issue,test,lunch hour pickup was quick.,no_issue,0.8552891,NEGATIVE,0.9743050932884216,0,0,1
+R000643,JJ0012970,No issues with the order. Staff were a bit quiet but polite.,no_issue,test,no issues with the order. staff were a bit quiet but polite.,staff_service,0.5412736,POSITIVE,0.9867871999740601,0,1,0
+R000650,JJ0013149,"The bananas were black and the bread was squished. Also the staffer was a bit short, minor.",product_quality,test,"the bananas were black and the bread was squished. also the staffer was a bit short, minor.",product_quality,0.93048954,NEGATIVE,0.9996345043182373,1,1,1
+R000654,JJ0013331,"The milk was warm and the eggs were cracked. Also the bag was torn, minor.",product_quality,test,"the milk was warm and the eggs were cracked. also the bag was torn, minor.",product_quality,0.9317529,NEGATIVE,0.9986034035682678,1,1,1
+R000665,JJ0014203,Pulled into the bay and the bags came out immediately.,no_issue,test,pulled into the bay and the bags came out immediately.,no_issue,0.79405236,POSITIVE,0.979619026184082,0,0,0
+R000696,JJ0013640,"Courier was on time, but no tomatoes and no basil.",missing_or_substitution,test,"courier was on time, but no tomatoes and no basil.",missing_or_substitution,0.90929884,NEGATIVE,0.9977636337280273,1,1,1
+R000699,JJ0013994,Courier was polite and the frozen stuff was well packed.,no_issue,test,courier was polite and the frozen stuff was well packed.,no_issue,0.8600695,POSITIVE,0.9998003840446472,0,0,0
+R000716,JJ0014556,No problems picking up my order.,no_issue,test,no problems picking up my order.,no_issue,0.81891423,POSITIVE,0.9962090253829956,0,0,0
+R000719,JJ0014825,Fresh produce and frozen stuff frozen.,no_issue,test,fresh produce and frozen stuff frozen.,no_issue,0.511289,POSITIVE,0.9856420159339905,0,0,0
+R000728,JJ0014842,Order picked up without issue.,no_issue,test,order picked up without issue.,no_issue,0.8498028,NEGATIVE,0.9686880707740784,0,0,1
+R000742,JJ0014489,Fresh and quick.,no_issue,test,fresh and quick.,no_issue,0.8108634,POSITIVE,0.9998546838760376,0,0,0
+R000749,JJ0014658,Cancelled because of a change in plans.,no_issue,test,cancelled because of a change in plans.,wait_time,0.45087788,NEGATIVE,0.9994452595710754,0,1,1
+R000756,JJ0015561,good,no_issue,test,good,no_issue,0.73408777,POSITIVE,0.9998161196708679,0,0,0
+R000763,JJ0015388,Pickup was alright.,no_issue,test,pickup was alright.,no_issue,0.8486425,POSITIVE,0.9980085492134094,0,0,0
+R000764,JJ0015389,The employee at the curb was rude and threw the bags in my trunk.,staff_service,test,the employee at the curb was rude and threw the bags in my trunk.,staff_service,0.7738123,NEGATIVE,0.9987226128578186,1,1,1
+R000766,JJ0015294,Big frozen order and everything was perfect. One star by mistake.,no_issue,test,big frozen order and everything was perfect. one star by mistake.,no_issue,0.84693426,POSITIVE,0.9956725835800171,0,0,0
+R000769,JJ0015298,The delivery fee went up again.,price,test,the delivery fee went up again.,price,0.9225304,POSITIVE,0.8324050903320312,1,1,0
+R000774,JJ0015621,"Oh wonderful, my ice cream has become a beverage.",product_quality,test,"oh wonderful, my ice cream has become a beverage.",product_quality,0.93188065,POSITIVE,0.9998563528060913,1,1,0
+R000776,JJ0015427,Ran a bit late tonight but the staff were apologetic and everything was perfect.,no_issue,test,ran a bit late tonight but the staff were apologetic and everything was perfect.,wait_time,0.753328,POSITIVE,0.9997959733009338,0,1,0
+R000781,JJ0016066,"The order was missing half the items. Also the staffer seemed annoyed, minor.",missing_or_substitution,test,"the order was missing half the items. also the staffer seemed annoyed, minor.",missing_or_substitution,0.66640735,NEGATIVE,0.9997848868370056,1,1,1
+R000800,JJ0016001,"The courier's cooler bag was a great idea, shame they didn't use it. Peas: liquid.",product_quality,test,"the courier's cooler bag was a great idea, shame they didn't use it. peas: liquid.",missing_or_substitution,0.37759078,NEGATIVE,0.9918185472488403,1,1,1
+R000802,JJ0016008,"Delivered right in the window, bags were neatly packed.",no_issue,test,"delivered right in the window, bags were neatly packed.",no_issue,0.8549858,POSITIVE,0.9987037181854248,0,0,0
+R000828,JJ0016455,It was fine. Nothing to write home about.,no_issue,test,it was fine. nothing to write home about.,no_issue,0.8559312,POSITIVE,0.8683595657348633,0,0,0
+R000846,JJ0016372,"Nothing missing, staff were friendly, decent produce.",no_issue,test,"nothing missing, staff were friendly, decent produce.",no_issue,0.82500833,POSITIVE,0.9993277788162231,0,0,0
+R000855,JJ0017089,"Courier was just about on time, and the substitutions were reasonable.",no_issue,test,"courier was just about on time, and the substitutions were reasonable.",no_issue,0.8207292,POSITIVE,0.9939039349555969,0,0,0
+R000862,JJ0017485,"They put in the wrong brand of almost everything. Also the courier was a bit late, minor.",missing_or_substitution,test,"they put in the wrong brand of almost everything. also the courier was a bit late, minor.",missing_or_substitution,0.7296727,NEGATIVE,0.9997072815895081,1,1,1
+R000864,JJ0016941,Courier was spot on time.,no_issue,test,courier was spot on time.,no_issue,0.85617167,POSITIVE,0.9980162382125854,0,0,0
+R000871,JJ0017506,"Easy pickup, thank you.",missing_or_substitution,test,"easy pickup, thank you.",no_issue,0.82748306,POSITIVE,0.9981339573860168,1,0,0
+R000872,JJ0016983,"Ready early, very smooth.",no_issue,test,"ready early, very smooth.",no_issue,0.8321527,POSITIVE,0.999806821346283,0,0,0
+R000873,JJ0017511,Got what I ordered. Staff seemed busy but it was fine.,no_issue,test,got what i ordered. staff seemed busy but it was fine.,no_issue,0.8548281,POSITIVE,0.9993652701377869,0,0,0
+R000885,JJ0017299,Courier said my bags were sitting there but staff took ages to hand them over. Prices were fine.,wait_time,test,courier said my bags were sitting there but staff took ages to hand them over. prices were fine.,staff_service,0.65111023,POSITIVE,0.990696907043457,1,1,0
+R000894,JJ0017797,The courier was quick. Sadly the frozen fish was soft and smelled off.,product_quality,test,the courier was quick. sadly the frozen fish was soft and smelled off.,product_quality,0.8848277,NEGATIVE,0.995864987373352,1,1,1
+R000915,JJ0018285,The milk was warm.,product_quality,test,the milk was warm.,product_quality,0.9249665,POSITIVE,0.9994045495986938,1,1,0
+R000918,JJ0018178,All items present and the frozen stuff was solid.,no_issue,test,all items present and the frozen stuff was solid.,no_issue,0.84561884,POSITIVE,0.9998107552528381,0,0,0
+R000920,JJ0017757,Cancelled because I'm going away for the weekend.,no_issue,test,cancelled because i'm going away for the weekend.,no_issue,0.4865112,NEGATIVE,0.9981532692909241,0,0,1
+R000928,JJ0018894,The courier arrived with everything and the eggs were intact.,no_issue,test,the courier arrived with everything and the eggs were intact.,no_issue,0.46715012,POSITIVE,0.999203622341156,0,0,0
+R000933,JJ0018388,Courier a few minutes late. No big deal.,no_issue,test,courier a few minutes late. no big deal.,wait_time,0.7387966,NEGATIVE,0.9995326995849609,0,1,1
+R000935,JJ0018768,The produce was great and the courier left it exactly where I asked.,no_issue,test,the produce was great and the courier left it exactly where i asked.,no_issue,0.78864086,NEGATIVE,0.9967530369758606,0,0,1
+R000940,JJ0018785,"Waited 45 minutes, cancelled.",wait_time,test,"waited 45 minutes, cancelled.",wait_time,0.9049361,NEGATIVE,0.9974627494812012,1,1,1
+R000943,JJ0018409,"Full order, polite staff.",no_issue,test,"full order, polite staff.",no_issue,0.7762246,POSITIVE,0.9986459612846375,0,0,0
+R000946,JJ0019088,Waited and waited and cancelled.,wait_time,test,waited and waited and cancelled.,wait_time,0.90044,NEGATIVE,0.9992583394050598,1,1,1
+R000953,JJ0018675,Courier came promptly.,no_issue,test,courier came promptly.,no_issue,0.84609765,POSITIVE,0.9547983407974243,0,0,0
+R000972,JJ0019203,good,no_issue,test,good,no_issue,0.73408777,POSITIVE,0.9998161196708679,0,0,0
+R000989,JJ0019459,good,no_issue,test,good,no_issue,0.73408777,POSITIVE,0.9998161196708679,0,0,0
+R000992,JJ0019756,Delivery came on schedule.,no_issue,test,delivery came on schedule.,no_issue,0.864774,POSITIVE,0.7742557525634766,0,0,0
+R001002,JJ0020315,Every item was there and the morning staff were cheerful.,no_issue,test,every item was there and the morning staff were cheerful.,no_issue,0.8586894,POSITIVE,0.9996809959411621,0,0,0
+R001003,JJ0019897,Morning delivery was fast.,no_issue,test,morning delivery was fast.,no_issue,0.8524794,NEGATIVE,0.9579693675041199,0,0,1
+R001006,JJ0019910,Sat at the curb for ages. Cancelled. Staff were polite at least.,wait_time,test,sat at the curb for ages. cancelled. staff were polite at least.,wait_time,0.8830045,NEGATIVE,0.9928101301193237,1,1,1
+R001012,JJ0020230,Picked up after a meeting. Quick.,no_issue,test,picked up after a meeting. quick.,no_issue,0.84565973,POSITIVE,0.9877358078956604,0,0,0
+R001032,JJ0020519,Nothing missing.,no_issue,test,nothing missing.,no_issue,0.7903456,POSITIVE,0.9917562007904053,0,0,0
+R001036,JJ0020717,"Pickup was quick, but the staff member was rude.",staff_service,test,"pickup was quick, but the staff member was rude.",staff_service,0.73252547,NEGATIVE,0.9981192946434021,1,1,1
+R001039,JJ0020539,slow,wait_time,test,slow,no_issue,0.6542753,NEGATIVE,0.9997313618659973,1,0,1
+R001066,JJ0021177,Nothing missing and very fresh produce.,no_issue,test,nothing missing and very fresh produce.,no_issue,0.7791301,POSITIVE,0.9997798800468445,0,0,0
+R001075,JJ0021520,The courier came by late morning with my groceries.,no_issue,test,the courier came by late morning with my groceries.,no_issue,0.7592719,NEGATIVE,0.9738426804542542,0,0,1
+R001107,JJ0022329,"Ready early, nothing missing, and they included a bag for my eggs. Thoughtful.",no_issue,test,"ready early, nothing missing, and they included a bag for my eggs. thoughtful.",missing_or_substitution,0.5941539,POSITIVE,0.9754487872123718,0,1,0
+R001109,JJ0021871,The courier was punctual and the substitutions were spot on.,no_issue,test,the courier was punctual and the substitutions were spot on.,no_issue,0.83625287,POSITIVE,0.968346118927002,0,0,0
+R001120,JJ0021956,"Waited too long and cancelled, but the manager called to apologize which was nice.",wait_time,test,"waited too long and cancelled, but the manager called to apologize which was nice.",wait_time,0.64463645,NEGATIVE,0.8845111131668091,1,1,1
+R001123,JJ0022408,Courier came quite a bit after the window.,wait_time,test,courier came quite a bit after the window.,no_issue,0.2975305,POSITIVE,0.5053870677947998,1,0,0
+R001134,JJ0022287,"Evening pickup, average experience.",no_issue,test,"evening pickup, average experience.",no_issue,0.8283313,NEGATIVE,0.9853373169898987,0,0,1
+R001137,JJ0022019,"The courier waited forever for the store, so I cancelled. Also got a spam text after, minor.",wait_time,test,"the courier waited forever for the store, so i cancelled. also got a spam text after, minor.",wait_time,0.89616156,NEGATIVE,0.9995519518852234,1,1,1
+R001141,JJ0022025,Cancelled because I left town early.,no_issue,test,cancelled because i left town early.,no_issue,0.6412951,NEGATIVE,0.9992535710334778,0,0,1
+R001147,JJ0022571,Ready right away.,no_issue,test,ready right away.,no_issue,0.83915645,POSITIVE,0.9993999004364014,0,0,0
+R001161,JJ0022631,Cancelled because I ended up eating out. Store's never let me down.,no_issue,test,cancelled because i ended up eating out. store's never let me down.,no_issue,0.5116044,POSITIVE,0.9981330037117004,0,0,0
+R001193,JJ0023373,Courier was quick and the frozen items were frozen.,no_issue,test,courier was quick and the frozen items were frozen.,no_issue,0.849543,NEGATIVE,0.9926353096961975,0,0,1
+R001197,JJ0023813,Everything there and the strawberries were really sweet.,no_issue,test,everything there and the strawberries were really sweet.,product_quality,0.92058337,POSITIVE,0.9998648166656494,0,1,0
+R001208,JJ0024198,Driver was friendly and the frozen stuff was rock hard.,no_issue,test,driver was friendly and the frozen stuff was rock hard.,no_issue,0.7228621,POSITIVE,0.893531322479248,0,0,0
+R001226,JJ0024256,Early pickup before work.,no_issue,test,early pickup before work.,no_issue,0.83306015,NEGATIVE,0.9978532195091248,0,0,1
+R001229,JJ0024771,"Courier was late. Also the bag ripped, minor.",wait_time,test,"courier was late. also the bag ripped, minor.",wait_time,0.8530298,NEGATIVE,0.9991137385368347,1,1,1
+R001232,JJ0024926,Got my groceries. The pickup staff were okay.,no_issue,test,got my groceries. the pickup staff were okay.,no_issue,0.8329731,POSITIVE,0.998394787311554,0,0,0
+R001234,JJ0024489,"Lunch hour pickup, no waiting at all.",no_issue,test,"lunch hour pickup, no waiting at all.",no_issue,0.8373615,NEGATIVE,0.9852097630500793,0,0,1
+R001247,JJ0024544,Fine afternoon pickup.,no_issue,test,fine afternoon pickup.,no_issue,0.8472541,POSITIVE,0.9948626160621643,0,0,0
+R001249,JJ0024380,Standard pickup.,no_issue,test,standard pickup.,no_issue,0.81333303,NEGATIVE,0.9823947548866272,0,0,1
+R001254,JJ0024894,Cancelled because my plans changed. Never had a problem with this store.,no_issue,test,cancelled because my plans changed. never had a problem with this store.,no_issue,0.72530174,POSITIVE,0.7260673642158508,0,0,0
+R001256,JJ0024447,"Quick pickup, but the rice was missing.",missing_or_substitution,test,"quick pickup, but the rice was missing.",missing_or_substitution,0.9263,NEGATIVE,0.9986875653266907,1,1,1
+R001260,JJ0025043,Online prices are higher than the store.,price,test,online prices are higher than the store.,price,0.9261833,POSITIVE,0.9924595952033997,1,1,0
+R001264,JJ0025411,Courier showed up with lunch supplies right away.,no_issue,test,courier showed up with lunch supplies right away.,no_issue,0.8167823,POSITIVE,0.7764542102813721,0,0,0
+R001269,JJ0025097,Every item delivered and the courier was cheerful.,no_issue,test,every item delivered and the courier was cheerful.,no_issue,0.8614416,POSITIVE,0.9997943043708801,0,0,0
+R001295,JJ0025898,good,no_issue,test,good,no_issue,0.73406094,POSITIVE,0.9998161196708679,0,0,0
+R001307,JJ0025961,Mid-afternoon pickup was great.,no_issue,test,mid-afternoon pickup was great.,no_issue,0.855354,POSITIVE,0.9997397065162659,0,0,0
+R001308,JJ0025794,Missing the milk.,missing_or_substitution,test,missing the milk.,missing_or_substitution,0.9295573,NEGATIVE,0.9997296929359436,1,1,1
+R001310,JJ0026262,"Afternoon pickup, no problems.",no_issue,test,"afternoon pickup, no problems.",no_issue,0.8453922,POSITIVE,0.962035059928894,0,0,0
+R001315,JJ0025990,The fees are getting out of hand.,price,test,the fees are getting out of hand.,price,0.87442076,NEGATIVE,0.9957798719406128,1,1,1
+R001328,JJ0026887,Morning delivery came quickly.,no_issue,test,morning delivery came quickly.,no_issue,0.8490764,POSITIVE,0.8105132579803467,0,0,0
+R001329,JJ0026347,The courier was punctual and my order was complete.,no_issue,test,the courier was punctual and my order was complete.,no_issue,0.82965004,NEGATIVE,0.8396320939064026,0,0,1
+R001342,JJ0026568,"The staff were lovely and fast, five stars for them. But the online prices are higher than in store and that's not okay.",price,test,"the staff were lovely and fast, five stars for them. but the online prices are higher than in store and that's not okay.",price,0.87806684,NEGATIVE,0.9988114833831787,1,1,1
+R001354,JJ0026603,"The courier asked if I wanted the bags inside, and my bananas were the perfect yellow.",no_issue,test,"the courier asked if i wanted the bags inside, and my bananas were the perfect yellow.",product_quality,0.75849813,POSITIVE,0.6470702886581421,0,1,0
+R001355,JJ0026451,"Courier was late. Also the receipt was wrong, minor.",wait_time,test,"courier was late. also the receipt was wrong, minor.",wait_time,0.8537537,NEGATIVE,0.9994484782218933,1,1,1
+R001365,JJ0027448,The order was late this morning.,wait_time,test,the order was late this morning.,wait_time,0.7682033,NEGATIVE,0.9674830436706543,1,1,1
+R001370,JJ0027206,Courier was polite and the produce was good.,no_issue,test,courier was polite and the produce was good.,no_issue,0.8481078,POSITIVE,0.9998476505279541,0,0,0
+R001375,JJ0027231,Fine. Two stars because the app is confusing.,no_issue,test,fine. two stars because the app is confusing.,no_issue,0.7337927,POSITIVE,0.9733350276947021,0,0,0
+R001388,JJ0027278,Courier was courteous and nothing was missing.,no_issue,test,courier was courteous and nothing was missing.,no_issue,0.8453785,POSITIVE,0.9712561368942261,0,0,0
+R001393,JJ0027549,slow,wait_time,test,slow,no_issue,0.65450746,NEGATIVE,0.9997313618659973,1,0,1
+R001414,JJ0028205,Courier came by before lunch.,no_issue,test,courier came by before lunch.,no_issue,0.8183534,NEGATIVE,0.9551067352294922,0,0,1
+R001443,JJ0028031,Did a 7pm pickup on the way back from hockey. Easy.,no_issue,test,did a 7pm pickup on the way back from hockey. easy.,no_issue,0.8340455,NEGATIVE,0.9955828785896301,0,0,1
+R001445,JJ0027868,Evening pickup.,no_issue,test,evening pickup.,no_issue,0.8435168,NEGATIVE,0.9862594604492188,0,0,1
+R001448,JJ0027873,Cancelled because I got groceries elsewhere. Never had a bad experience here.,no_issue,test,cancelled because i got groceries elsewhere. never had a bad experience here.,no_issue,0.7636772,POSITIVE,0.9712599515914917,0,0,0
+R001460,JJ0028725,Courier was considerate and my bag of potatoes was right there with everything else.,no_issue,test,courier was considerate and my bag of potatoes was right there with everything else.,missing_or_substitution,0.49242502,POSITIVE,0.8039714694023132,0,1,0
+R001488,JJ0029291,"Evening pickup, great.",no_issue,test,"evening pickup, great.",no_issue,0.8543189,POSITIVE,0.9995693564414978,0,0,0
+R001497,JJ0029316,Early pickup was quick.,no_issue,test,early pickup was quick.,no_issue,0.8464495,NEGATIVE,0.9911080598831177,0,0,1
+R001508,JJ0029394,Courier came at lunch.,no_issue,test,courier came at lunch.,no_issue,0.8552241,NEGATIVE,0.8325467705726624,0,0,1
+R001510,JJ0029411,Cancelled after waiting.,wait_time,test,cancelled after waiting.,wait_time,0.8954042,NEGATIVE,0.9995784163475037,1,1,1
+R001521,JJ0029908,"Courier arrived quite a bit late because the order took a while. Also they forgot the receipt, but that's minor.",wait_time,test,"courier arrived quite a bit late because the order took a while. also they forgot the receipt, but that's minor.",wait_time,0.7423229,NEGATIVE,0.9991161227226257,1,1,1
+R001527,JJ0029511,Thanks for the extra 20 minutes to enjoy my porch while waiting. Truly express.,wait_time,test,thanks for the extra 20 minutes to enjoy my porch while waiting. truly express.,wait_time,0.8139579,POSITIVE,0.9994615912437439,1,1,0
+R001545,JJ0030159,Courier showed up at three like clockwork.,no_issue,test,courier showed up at three like clockwork.,no_issue,0.64238006,POSITIVE,0.5792994499206543,0,0,0
+R001547,JJ0030676,They left out my loaf of sourdough.,missing_or_substitution,test,they left out my loaf of sourdough.,product_quality,0.7259361,NEGATIVE,0.9996165037155151,1,1,1
+R001564,JJ0031061,Lunch pickup between classes.,no_issue,test,lunch pickup between classes.,no_issue,0.8247143,NEGATIVE,0.988839328289032,0,0,1
+R001567,JJ0031299,All items there and the attendant was very sweet.,no_issue,test,all items there and the attendant was very sweet.,no_issue,0.6375689,POSITIVE,0.999823272228241,0,0,0
+R001568,JJ0030770,The order was right. The person at the curb was alright.,no_issue,test,the order was right. the person at the curb was alright.,no_issue,0.7650748,POSITIVE,0.9993823766708374,0,0,0
+R001583,JJ0031101,the store courier was lovely and fast.,no_issue,test,the store courier was lovely and fast.,no_issue,0.8471936,POSITIVE,0.9998288154602051,0,0,0
+R001595,JJ0031145,Wonderful. The the store courier and I spent a lovely 50 minutes waiting for an order that never got packed. Cancelled.,wait_time,test,wonderful. the the store courier and i spent a lovely 50 minutes waiting for an order that never got packed. cancelled.,wait_time,0.88944197,POSITIVE,0.9593669772148132,1,1,0
+R001606,JJ0031446,the store staff were kind and nothing was missing from a big order.,no_issue,test,the store staff were kind and nothing was missing from a big order.,no_issue,0.77427554,NEGATIVE,0.6458316445350647,0,0,1
+R001609,JJ0031971,the store had it ready early and the bread was still warm.,no_issue,test,the store had it ready early and the bread was still warm.,product_quality,0.5958781,POSITIVE,0.9995155334472656,0,1,0
+R001615,JJ0031905,the store courier showed up on time. Nothing missing.,no_issue,test,the store courier showed up on time. nothing missing.,no_issue,0.80448353,NEGATIVE,0.9373714923858643,0,0,1
+R001618,JJ0031919,the store had everything and the produce was gorgeous.,no_issue,test,the store had everything and the produce was gorgeous.,no_issue,0.71747524,POSITIVE,0.9998797178268433,0,0,0
+R001625,JJ0032603,the store courier was on time.,staff_service,test,the store courier was on time.,no_issue,0.84164274,POSITIVE,0.8408576846122742,1,0,0
+R001653,JJ0032330,the store had me waiting in the lot for half an hour past my slot.,staff_service,test,the store had me waiting in the lot for half an hour past my slot.,wait_time,0.87338793,NEGATIVE,0.9991495609283447,1,1,1
+R001659,JJ0032708,the store courier was efficient.,no_issue,test,the store courier was efficient.,no_issue,0.8578233,POSITIVE,0.9997361302375793,0,0,0
+R001664,JJ0033134,the store courier came on time.,no_issue,test,the store courier came on time.,no_issue,0.8444978,NEGATIVE,0.6848781704902649,0,0,1
+R001692,JJ0033538,The the store courier had to wait for my order to be packed. Arrived late. Groceries were fine.,wait_time,test,the the store courier had to wait for my order to be packed. arrived late. groceries were fine.,wait_time,0.8947409,POSITIVE,0.9477870464324951,1,1,0
+R001693,JJ0034134,the store pickup was perfect.,no_issue,test,the store pickup was perfect.,no_issue,0.84098816,POSITIVE,0.9997430443763733,0,0,0
+R001700,JJ0033591,Every item made it and the produce was fresher than what I'd pick myself.,no_issue,test,every item made it and the produce was fresher than what i'd pick myself.,no_issue,0.6259054,POSITIVE,0.9993083477020264,0,0,0
+R001709,JJ0033620,"the store pickup, no issues.",no_issue,test,"the store pickup, no issues.",no_issue,0.83532244,NEGATIVE,0.9684271812438965,0,0,1
+R001711,JJ0034033,Waited too long at the store. Cancelled.,wait_time,test,waited too long at the store. cancelled.,wait_time,0.9052194,NEGATIVE,0.9997777342796326,1,1,1
+R001712,JJ0033628,"the store at 2pm, no problems.",no_issue,test,"the store at 2pm, no problems.",no_issue,0.8430026,POSITIVE,0.9633697867393494,0,0,0
+R001714,JJ0033634,the store staff were great and the frozen stuff was solid.,no_issue,test,the store staff were great and the frozen stuff was solid.,no_issue,0.8038981,POSITIVE,0.9998692274093628,0,0,0
+R001720,JJ0034062,"Picked up around four, quick.",no_issue,test,"picked up around four, quick.",no_issue,0.81044203,POSITIVE,0.9017794728279114,0,0,0
+R001722,JJ0034063,The the store ice cream was a bit soft.,product_quality,test,the the store ice cream was a bit soft.,product_quality,0.9308099,POSITIVE,0.929682731628418,1,1,0
+R001737,JJ0034778,the store staff were helpful and the produce was fresh.,no_issue,test,the store staff were helpful and the produce was fresh.,no_issue,0.8340674,POSITIVE,0.9998093247413635,0,0,0
+R001762,JJ0035000,The the store courier enjoyed a lovely extra 15 minutes in the parking lot. So did my groceries.,wait_time,test,the the store courier enjoyed a lovely extra 15 minutes in the parking lot. so did my groceries.,wait_time,0.68887603,POSITIVE,0.9983986020088196,1,1,0
+R001789,JJ0035204,"The asparagus was gorgeous, nothing was missing, and the attendant joked with my son.",price,test,"the asparagus was gorgeous, nothing was missing, and the attendant joked with my son.",product_quality,0.43442816,POSITIVE,0.9993329644203186,1,1,0
+R001795,JJ0035243,"Mid-afternoon pickup, middle of the road.",no_issue,test,"mid-afternoon pickup, middle of the road.",no_issue,0.8396871,NEGATIVE,0.9917008280754089,0,0,1
+R001802,JJ0035741,The the store milk was warm.,product_quality,test,the the store milk was warm.,product_quality,0.9279494,POSITIVE,0.9986706972122192,1,1,0
+R001809,JJ0035329,Cancelled after waiting at the store forever.,wait_time,test,cancelled after waiting at the store forever.,wait_time,0.90234005,NEGATIVE,0.9997292160987854,1,1,1
+R001827,JJ0035852,rude staff,staff_service,test,rude staff,staff_service,0.6178124,NEGATIVE,0.9996705055236816,1,1,1
+R001832,JJ0036033,the store delivery fee went up.,price,test,the store delivery fee went up.,price,0.9224239,NEGATIVE,0.8910350203514099,1,1,1
+R001853,JJ0036449,Grabbed groceries at lunch. Nothing special.,no_issue,test,grabbed groceries at lunch. nothing special.,no_issue,0.84436315,NEGATIVE,0.9994239807128906,0,0,1
+R001859,JJ0036636,"The the store courier was quick, but they swapped my bread.",missing_or_substitution,test,"the the store courier was quick, but they swapped my bread.",missing_or_substitution,0.92097884,NEGATIVE,0.9848781228065491,1,1,1
+R001885,JJ0037391,Courier arrived at eleven sharp.,no_issue,test,courier arrived at eleven sharp.,no_issue,0.8228269,POSITIVE,0.5568175315856934,0,0,0
+R001886,JJ0037111,The courier was helpful and the order was complete.,no_issue,test,the courier was helpful and the order was complete.,no_issue,0.8497838,POSITIVE,0.9984127283096313,0,0,0
+R001901,JJ0037317,The produce was lovely and the attendant was very helpful.,no_issue,test,the produce was lovely and the attendant was very helpful.,no_issue,0.77198,POSITIVE,0.9998431205749512,0,0,0
+R001910,JJ0037596,"Great, the store kept me waiting until I cancelled.",wait_time,test,"great, the store kept me waiting until i cancelled.",wait_time,0.8741967,NEGATIVE,0.9365008473396301,1,1,1
+R001920,JJ0037724,"the store pickup was fine, but the online prices are higher.",price,test,"the store pickup was fine, but the online prices are higher.",price,0.9172714,NEGATIVE,0.6535593271255493,1,1,1
+R001927,JJ0037999,The courier was courteous and the order was complete.,no_issue,test,the courier was courteous and the order was complete.,no_issue,0.8340174,POSITIVE,0.9993938207626343,0,0,0
+R001957,JJ0038536,"The courier waited forever at the store, so I cancelled.",wait_time,test,"the courier waited forever at the store, so i cancelled.",wait_time,0.898976,NEGATIVE,0.9995743632316589,1,1,1
+R002017,JJ0039556,The the store courier brought me warm ice cream. Lovely.,product_quality,test,the the store courier brought me warm ice cream. lovely.,product_quality,0.92828697,POSITIVE,0.999812662601471,1,1,0
+R002023,JJ0039581,Picked up during my lunch break. It was all right.,no_issue,test,picked up during my lunch break. it was all right.,no_issue,0.77514166,POSITIVE,0.9998247027397156,0,0,0
+R002030,JJ0040057,"Oh lovely, warm cream cheese. Just what I wanted.",product_quality,test,"oh lovely, warm cream cheese. just what i wanted.",product_quality,0.93058586,POSITIVE,0.9997944235801697,1,1,0

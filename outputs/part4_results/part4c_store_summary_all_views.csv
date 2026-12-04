@@ -1,0 +1,16 @@
+store_name,view,reviews,complaints,pct_complaint,wait_time,pct_wait_time
+Ainslie,Coded only – OBSERVED labels,210,89,42.4,26,12.4
+Elmsford,Coded only – OBSERVED labels,417,167,40.0,72,17.3
+Harbourview,Coded only – OBSERVED labels,309,131,42.4,44,14.2
+Millbrook,Coded only – OBSERVED labels,272,106,39.0,41,15.1
+Westdale,Coded only – OBSERVED labels,235,94,40.0,23,9.8
+Ainslie,Uncoded only – PREDICTED labels,80,35,43.8,8,10.0
+Elmsford,Uncoded only – PREDICTED labels,182,75,41.2,24,13.2
+Harbourview,Uncoded only – PREDICTED labels,127,50,39.4,21,16.5
+Millbrook,Uncoded only – PREDICTED labels,107,44,41.1,23,21.5
+Westdale,Uncoded only – PREDICTED labels,106,39,36.8,16,15.1
+Ainslie,Combined – observed coded + predicted uncoded (estimate),290,124,42.8,34,11.7
+Elmsford,Combined – observed coded + predicted uncoded (estimate),599,242,40.4,96,16.0
+Harbourview,Combined – observed coded + predicted uncoded (estimate),436,181,41.5,65,14.9
+Millbrook,Combined – observed coded + predicted uncoded (estimate),379,150,39.6,64,16.9
+Westdale,Combined – observed coded + predicted uncoded (estimate),341,133,39.0,39,11.4

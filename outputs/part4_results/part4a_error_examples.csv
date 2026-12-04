@@ -1,0 +1,4 @@
+actual,predicted,cell_count,confidence,review_text
+no_issue,product_quality,4,0.921,Everything there and the strawberries were really sweet.
+wait_time,no_issue,4,0.655,slow
+no_issue,staff_service,3,0.731,"Everything I ordered made it, and the young guy at the curb was very patient with my questions."
